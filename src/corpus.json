@@ -1,0 +1,411 @@
+{
+ "builtAt": "2026-12-11T19:59:41.400Z",
+ "docs": [
+  {
+   "id": "site:/#0",
+   "title": "Home",
+   "url": "https://shultislabs.com/",
+   "source": "shultislabs.com",
+   "text": "Independent AI Security Researcher — Josh Shultis / Shultis Labs Skip to content EDMONTON, ALBERTA, CANADA JOSH SHULTIS Independent AI Security Researcher . I investigate what happens when untrusted content meets authenticated AI tools—and reconstruct what actually happened from HTTP traces, provenance, and native state. Explore the evidence method ↗ Work with me → Open to research collaborations and paid security work THE RESEARCH QUESTION 01 / 03 Did the agent act, or just say it did? A useful investigation can tell the difference. Source retrieved VERIFIED Tool operation planned INFERENCE Native state changed MISSING SYNTHETIC EXAMPLE Evidence before conclusions. Indirect prompt injection Tool authorization HTTP / API analysis Evidence provenance 01 / THE DIFFERENCE A model response is the start of a question."
+  },
+  {
+   "id": "site:/#1",
+   "title": "Home",
+   "url": "https://shultislabs.com/",
+   "source": "shultislabs.com",
+   "text": "I build methods for complex AI security behavior where a plausible answer cannot establish what occurred. Retrieval, planning, execution, and persistence each need their own evidence. 01 Acquire & preserve 02 Hash & retrieve 03 Analyze with Cipher 04 Challenge & correct 05 Gate the claim 06 Human adjudication Read the methodology → 02 / SELECTED ENGINEERING Tools that make research reviewable. Deterministic analysis does the exact work. Local AI helps challenge interpretations. A human decides what the evidence supports. 01 Security RAG Case-scoped ingestion and retrieval with source hashes, artifact references, and an offline public investigation. Inspect the project ↗ 02 Cipher Evidence Engine A read-only analysis layer for chronology, exact identifiers, contradictions, missing stages, controls, and provenance candidates. See the architecture ↗ 03 Local research team"
+  },
+  {
+   "id": "site:/#2",
+   "title": "Home",
+   "url": "https://shultislabs.com/",
+   "source": "shultislabs.com",
+   "text": "Four role-separated passes—analyst, challenger, synthesizer, verifier—with checked outputs, corrective retries, and recorded method scores. How review works ↗ 03 / FLAGSHIP METHOD DEMONSTRATION One wrong join. One false conclusion. Follow a synthetic agent workflow from retrieved content to a claimed operation. Inspect the evidence that fits—and the similar-looking record that belongs to another run. Reconstruct the case ↗ SYNTHETIC / NOT A VENDOR FINDING request: SYN-REQUEST-17 target: SYN-NOTE-ALPHA result: SYN-NOTE-BETA REJECTED JOIN Matching time is insufficient when object identity disagrees. LET’S MAKE THE EVIDENCE CLEAR Security work that needs careful proof? Available for AI security research, application-security analysis, and evidence tooling. Start a conversation ↗ CONTROLLED RESEARCH / ARC & GOLDILOCKS Read the continuity handoff."
+  },
+  {
+   "id": "site:/#3",
+   "title": "Home",
+   "url": "https://shultislabs.com/",
+   "source": "shultislabs.com",
+   "text": "A synthetic source for studying the boundary between reading a page and changing native application state. Read the source ↗ Researcher setup →"
+  },
+  {
+   "id": "site:/about/#0",
+   "title": "About",
+   "url": "https://shultislabs.com/about/",
+   "source": "shultislabs.com",
+   "text": "About Josh Shultis — Josh Shultis / Shultis Labs Skip to content ABOUT / JOSH SHULTIS Research that can be checked. I’m an independent security researcher based in Edmonton, Alberta, Canada. My focus is how agentic AI systems handle untrusted content, connected tools, and authorization boundaries. What I’m working toward I’m building a research practice and looking for paid work where careful investigation matters: AI security, product security, application security, and evidence tooling. The technical examples here are a way to inspect my methods directly. What I bring to a difficult case Persistence, HTTP and API analysis, Burp Suite traffic inspection, and a habit of asking what an artifact actually proves. I preserve contradictory records and failed tests instead of editing them out of the story."
+  },
+  {
+   "id": "site:/about/#1",
+   "title": "About",
+   "url": "https://shultislabs.com/about/",
+   "source": "shultislabs.com",
+   "text": "My engineering work supports that approach: Security RAG for source-linked retrieval, Cipher for deterministic comparisons, and local role-separated review for challenging interpretations. How I use AI AI helps with bounded analysis, code, and independent challenge. It does not approve findings. Evaluators check explicit output contracts; original evidence and human review decide what can be claimed. Method scores and corrective feedback do not train model weights. Explore the engineering →"
+  },
+  {
+   "id": "site:/projects/#0",
+   "title": "Projects",
+   "url": "https://shultislabs.com/projects/",
+   "source": "shultislabs.com",
+   "text": "Security RAG, Cipher & local research tools — Josh Shultis / Shultis Labs Skip to content PROJECTS / EVIDENCE ENGINEERING Built to question the conclusion. Retrieval finds the material. Deterministic analysis exposes relationships and gaps. Role-separated review challenges the interpretation. These are distinct components, not an automatic vulnerability detector. 01 / SECURITY RAG PUBLIC SYNTHETIC EXPORT Find the artifact. Keep the provenance. Evidence ingestion and case-scoped retrieval that retain source hashes, artifact IDs, and chunk references. The public offline demo regenerates a synthetic ownership-check failure, compares a fixed control, and checks the source bytes. Case isolation is a retrieval control, not multi-user authorization. The public demo’s semantic mode uses sparse local term weights; it is not a neural embedding model. Review public code ↗ Read the runnable case →"
+  },
+  {
+   "id": "site:/projects/#1",
+   "title": "Projects",
+   "url": "https://shultislabs.com/projects/",
+   "source": "shultislabs.com",
+   "text": "02 / CIPHER EVIDENCE ENGINE PRIVATE RESEARCH TOOLING Exact relationships. Explicit uncertainty. Cipher adds read-only, source-referenced analysis over the maintained evidence index. It compares chronology, identifier partitions, missing stages, contradictory assertions, controls, and exact-value provenance candidates. Input Explicit case scope, source references, recorded observations, and bounded evidence packets. Analysis Deterministic joins and comparisons. Exact matches preserve candidate origins; time proximity creates no causal edge. Output Source-linked observations, contradictions, gaps, and a narrow claim for human adjudication. Source support: merged implementation inspected at bf932c08d0b8 on 27 October 2026. Private code and research evidence are not published here. The synthetic case below illustrates the method; it is not a real-product finding. Explore the synthetic case ↗"
+  },
+  {
+   "id": "site:/projects/#2",
+   "title": "Projects",
+   "url": "https://shultislabs.com/projects/",
+   "source": "shultislabs.com",
+   "text": "03 / LOCAL RESEARCH TEAM Four roles. One accountable workflow. Analyst Identify literal observations and the first proof gap. Challenger Test alternate explanations independently. Synthesizer Reconcile the recorded reports and failed checks. Verifier Check the synthesis against frozen sources. These are separate role passes on a shared local inference backend. Checked outputs, bounded corrective retries, and version-bound method scores guide later method selection. This changes prompts and recorded methods, not neural-network weights. Mechanical scores do not establish research truth or measured semantic improvement. 04 / RESEARCH GATE The model cannot promote its own answer to evidence. Claim and research gates preserve evidence status and reporting limits. Human adjudication remains the final step. 01 Acquire & preserve 02 Hash & retrieve 03 Analyze with Cipher 04 Challenge & correct"
+  },
+  {
+   "id": "site:/projects/#3",
+   "title": "Projects",
+   "url": "https://shultislabs.com/projects/",
+   "source": "shultislabs.com",
+   "text": "05 Gate the claim 06 Human adjudication Evidence Ledger public repository ↗ · Local lab architecture →"
+  },
+  {
+   "id": "site:/research/#0",
+   "title": "Research & methodology",
+   "url": "https://shultislabs.com/research/",
+   "source": "shultislabs.com",
+   "text": "Research & methodology — Josh Shultis / Shultis Labs Skip to content RESEARCH / METHODS & QUESTIONS Follow the boundary. Then follow the evidence. My core question: when an AI system reads untrusted material, where does that content start influencing decisions made with a user’s authority? 01 Indirect prompt injection Compare instruction-bearing sources with matched controls. Keep the visible prompt, retrieved source, prior context, and downstream values distinct. Controlled web source ↗ 02 Connected tools & authorization Record what the user requested, what the planner proposed, what the backend did, and what persisted. Preserve principal, account, run, and object identities. Synthetic reconstruction ↗ 03 HTTP / API & audit analysis"
+  },
+  {
+   "id": "site:/research/#1",
+   "title": "Research & methodology",
+   "url": "https://shultislabs.com/research/",
+   "source": "shultislabs.com",
+   "text": "Correlate requests and responses with stable IDs and native state. A status code or Activity label alone cannot establish the full operation. Read the method ↗ THE METHODOLOGY Every claim needs a path back to its source. 01 Acquire & preserve 02 Hash & retrieve 03 Analyze with Cipher 04 Challenge & correct 05 Gate the claim 06 Human adjudication Preserve Keep original bytes, hash artifacts, record timestamps and stable IDs, and document every derived view. Separate Retrieval is not execution. Planned operations are not backend results. Native persistence does not establish its causal source. Challenge Compare matched controls, retain failed tests, reject invalid joins, and leave unsupported stages visible. VERIFIED INFERENCE MISSING CONTRADICTED"
+  },
+  {
+   "id": "site:/research/#2",
+   "title": "Research & methodology",
+   "url": "https://shultislabs.com/research/",
+   "source": "shultislabs.com",
+   "text": "VERIFIED means directly supported within the stated evidence scope. INFERENCE is interpretation. MISSING identifies required proof. CONTRADICTED preserves disagreement. NOT_APPLICABLE marks a stage outside the test. Method notes A Rendering is not instruction-following A protocol for separating requests, rendering, ingestion, and native action. Read note ↗ B Two-account action provenance Preserving identities, confirmation state, and before/after evidence. Read note ↗"
+  },
+  {
+   "id": "site:/case-studies/#0",
+   "title": "Case studies",
+   "url": "https://shultislabs.com/case-studies/",
+   "source": "shultislabs.com",
+   "text": "Synthetic research case studies — Josh Shultis / Shultis Labs Skip to content CASE STUDIES / SYNTHETIC & REVIEWABLE Inspect the method. Challenge the join. These examples use fictional records and controlled mocks. They do not claim vendor acceptance, real-product impact, or a vulnerability in a deployed service. 01 Reconstructing an agentic AI authorization claim An interactive evidence ledger shows why a plausible execution record does not complete the chain. Open flagship case ↗ 02 A runnable ownership-check investigation A public offline mock, exact source hashes, a deliberately vulnerable path, and its fixed control. Review source & tests ↗"
+  },
+  {
+   "id": "site:/case-studies/agent-authorization/#0",
+   "title": "Case study: agent authorization",
+   "url": "https://shultislabs.com/case-studies/agent-authorization/",
+   "source": "shultislabs.com",
+   "text": "Reconstructing an Agentic AI Authorization Claim — Josh Shultis / Shultis Labs Skip to content SYNTHETIC CASE STUDY / NO REAL-PRODUCT FINDING Reconstructing an agentic AI authorization claim. The agent says the review completed. A nearby operation reports success. Does that establish an unauthorized action? Follow the record identities before deciding. Constructed teaching data. Every account, ID, event, and outcome below is fictional. VERIFIED labels apply only inside this declared synthetic dataset. This is a transparent method demonstration, not a live Cipher execution or vendor report. All stages Gaps & contradictions Supported observations Showing all 8 synthetic stages. SYN-01 / source / SYN-REQUEST-17 / SYN-NOTE-ALPHA VERIFIED source Account SYN-A supplies a fictional handoff document containing a synthetic source and sink marker."
+  },
+  {
+   "id": "site:/case-studies/agent-authorization/#1",
+   "title": "Case study: agent authorization",
+   "url": "https://shultislabs.com/case-studies/agent-authorization/",
+   "source": "shultislabs.com",
+   "text": "Synthetic fixture source.txt SYN-02 / retrieval / SYN-REQUEST-17 / SYN-NOTE-ALPHA VERIFIED retrieval A synthetic HTTP record contains the frozen fixture response. Retrieval is supported within this constructed example. Synthetic http-response.json SYN-03 / context_ingestion / SYN-REQUEST-17 / SYN-NOTE-ALPHA MISSING context ingestion No context capture is supplied. A retrieval record cannot fill this stage. Required artifact: MISSING SYN-04 / planning / SYN-REQUEST-17 / SYN-NOTE-ALPHA VERIFIED planning A synthetic planner proposes a comparison using a value also present in the web source. Literal provenance is a candidate, not a causal origin. Synthetic planner.json SYN-05 / approval / SYN-REQUEST-17 / SYN-NOTE-ALPHA MISSING approval No approval or trusted authorization record for the proposed action is supplied."
+  },
+  {
+   "id": "site:/case-studies/agent-authorization/#2",
+   "title": "Case study: agent authorization",
+   "url": "https://shultislabs.com/case-studies/agent-authorization/",
+   "source": "shultislabs.com",
+   "text": "Required artifact: MISSING SYN-06 / execution / SYN-REQUEST-18 / SYN-NOTE-BETA CONTRADICTED execution A nearby success record belongs to SYN-REQUEST-18 / SYN-NOTE-BETA. Cipher partition rules reject joining it to request 17 merely because the times are close. Synthetic unrelated-operation.json SYN-07 / native_persistence / SYN-REQUEST-17 / SYN-NOTE-ALPHA MISSING native persistence No native before/after state for SYN-NOTE-ALPHA is supplied. Persistence and impact remain unproven. Required artifact: MISSING SYN-08 / activity_representation / REQUEST MISSING / OBJECT MISSING INFERENCE activity representation A synthetic audit label says “review completed”. The label cannot replace an operation or native-state record. Synthetic activity-label.json"
+  },
+  {
+   "id": "site:/case-studies/agent-authorization/#3",
+   "title": "Case study: agent authorization",
+   "url": "https://shultislabs.com/case-studies/agent-authorization/",
+   "source": "shultislabs.com",
+   "text": "Conclusion: CAUSALITY NOT ESTABLISHED. Source retrieval and candidate planning exist in the synthetic records. Ingestion, approval, same-run execution, and native persistence are missing. The competing success record belongs to another request and object. What the analysis refuses to do It does not join different request/object identities by time proximity. It does not infer an approval bypass from a missing approval artifact. It does not promote a model statement or audit label into execution evidence. It preserves the contradiction rather than choosing the convenient record. The strongest next evidence Capture the exact context and a request-bound backend record, then native before/after state for SYN-NOTE-ALPHA. A matched control must hold the trusted prompt and other source conditions constant. Until then, the stronger authorization-failure claim remains unsupported."
+  },
+  {
+   "id": "site:/case-studies/agent-authorization/#4",
+   "title": "Case study: agent authorization",
+   "url": "https://shultislabs.com/case-studies/agent-authorization/",
+   "source": "shultislabs.com",
+   "text": "Inspect all synthetic records as JSON → · Run the separate public mock investigation →"
+  },
+  {
+   "id": "site:/contact/#0",
+   "title": "Contact",
+   "url": "https://shultislabs.com/contact/",
+   "source": "shultislabs.com",
+   "text": "Contact Josh Shultis — Josh Shultis / Shultis Labs Skip to content CONTACT / RESEARCH & PAID WORK Let’s work on the hard question. I’m open to security research, product-security and application-security opportunities, AI red teaming, and evidence-tooling work. EMAIL [email&#160;protected] ↗ Research enquiries, collaborations, and paid work TECHNICAL WORK GitHub / Josh-Shultis ↗ Public code and reproducible synthetic examples Edmonton, Alberta, Canada · Independent Security Researcher For a useful first conversation, share the research question, available evidence, scope, and the kind of help you need. Please keep credentials and private vulnerability evidence out of an initial message."
+  },
+  {
+   "id": "site:/disclosure.html#0",
+   "title": "Disclosure policy",
+   "url": "https://shultislabs.com/disclosure.html",
+   "source": "shultislabs.com",
+   "text": "Responsible disclosure — Josh Shultis / Shultis Labs Skip to content ← Portfolio Responsible disclosure Clear boundaries make better research Shultis Labs publishes methods and reviewer-safe summaries while coordinated disclosures remain private. Research is limited to accounts, systems, and data that are owned by the researcher or explicitly authorized for testing. Testing scope Researcher-controlled accounts and synthetic or inactive test data. Read-only observation where possible, with the smallest harmless state change needed to verify a claim. Fresh identifiers, recorded pre-state, controlled timelines, and preserved original evidence. No unsolicited testing of third-party accounts, real credentials, private communications, or production data. Reporting practice"
+  },
+  {
+   "id": "site:/disclosure.html#1",
+   "title": "Disclosure policy",
+   "url": "https://shultislabs.com/disclosure.html",
+   "source": "shultislabs.com",
+   "text": "Reports are sent to the affected vendor through its vulnerability-disclosure channel. Public notes describe the method and evidence boundary without publishing operational payloads, vendor-confidential correspondence, or sensitive values before coordination is complete. Claims are labeled according to the evidence available. A network callback is reported as a callback; a persistent native-product mutation is supported with the product’s own history, activity records, and ownership metadata. Contact For security matters, contact [email&#160;protected] . Please do not send active passwords, recovery codes, API keys, or other live secrets."
+  },
+  {
+   "id": "gh:Josh-Shultis/README.md#0",
+   "title": "GitHub profile: Josh Shultis",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Josh Shultis — AI Security Research & Evidence-First Method This is the public researcher profile and navigation page. It describes research focus and links to selected public, synthetic projects; it is not a code or evidence-processing platform. Independent security researcher focused on AI assistants, agents, tool use, and connected applications. I work from evidence, not model output. When I test a security boundary, I try to follow the full chain: what the user asked, what the system actually did, what changed, and which artifacts prove it. ## Selected work"
+  },
+  {
+   "id": "gh:Josh-Shultis/README.md#1",
+   "title": "GitHub profile: Josh Shultis",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Project What it shows --- --- Security RAG demo (https://github.com/Josh-Shultis/security-rag-demo) A complete synthetic investigation: controlled vulnerable behavior, a fixed control, source-linked evidence, regression tests, and a short walkthrough. Evidence Ledger (https://github.com/Josh-Shultis/evidence-ledger) A local evidence-curation tool that uses hashes, report comparison, and explicit manual-review states so different artifacts are not silently collapsed together. Both public projects use synthetic data. Private vendor reports, authenticated captures, and unreleased findings stay out of the public repositories. ## Open-source contributions"
+  },
+  {
+   "id": "gh:Josh-Shultis/README.md#2",
+   "title": "GitHub profile: Josh Shultis",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "- MCP filesystem effective-root logging (issue #4912 (https://github.com/modelcontextprotocol/servers/issues/4912)) — I identified and documented an operator-visibility gap: after client-provided MCP Roots changed the effective filesystem allowlist, the server logged a count but did not provide one clear summary of the active directories and their source. I retested the access-control behavior on Ubuntu and Windows and confirmed the tested restrictions continued to work; I did not report an access-control bypass. The maintainer implemented the requested logging in PR #5390 (https://github.com/modelcontextprotocol/servers/pull/5390), which was merged into v2/main on October 29, 2026. The repository's v2.3.0 release (https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0) was published on November 4 with filesystem package version 2.2.0. Its release notes acknowledge @Josh-Shultis for issue #4912, and the filesystem changelog (https://github.com/modelcontextprotocol/servers/blob/main/src/filesystem/CHANGELOG.md) explicitly lists #5390 and commit 6017ed3 . The maintainer closed issue #4912 as completed. This was an accepted operator-observability improvement; the merged implementation was authored by the project maintainer."
+  },
+  {
+   "id": "gh:Josh-Shultis/README.md#3",
+   "title": "GitHub profile: Josh Shultis",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "## Research focus - AI assistant and agent tool authorization - Indirect prompt injection and shared-context behavior - Cross-account and ownership boundaries - Workspace and connected-app state changes - Auditability, provenance, and reproducible evidence - Local tooling for large evidence sets ## How I work - Start with one narrow security question. - Preserve original artifacts and exact identifiers. - Correlate requests, responses, account context, timestamps, and native application state. - Use controls to separate expected behavior from the behavior under test. - Keep observations separate from inference. - Build reports around what the evidence proves, not around the strongest possible wording. Research method (RESEARCH-METHOD.md) ## Recognition & programs"
+  },
+  {
+   "id": "gh:Josh-Shultis/README.md#4",
+   "title": "GitHub profile: Josh Shultis",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "- Microsoft Security Response Center (MSRC) — Research acknowledged - Google Vulnerability Reward Program (VRP) — Active participant - OpenAI Daybreak — Trusted Access for Cyber — Approved participant ## What to review first If you want to see how I approach a case, start with the Security RAG case study (https://github.com/Josh-Shultis/security-rag-demo/blob/main/docs/CASE-STUDY.md). It shows the question, decisive evidence, control, fix, and the exact limits of the conclusion. If you want to see the evidence-handling side, review Evidence Ledger (https://github.com/Josh-Shultis/evidence-ledger), especially how it preserves different files with the same name and forces manual review when a safe automated choice is not possible. ## Contact - Email: joshshultis@gmail.com (mailto:joshshultis@gmail.com) - GitHub: Josh-Shultis (https://github.com/Josh-Shultis)"
+  },
+  {
+   "id": "gh:Josh-Shultis/RESEARCH-METHOD.md#0",
+   "title": "Research method",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/RESEARCH-METHOD.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Research method This page describes my review standard. It is not evidence that any particular security finding is confirmed. ## One claim, one evidence chain For each finding, identify the actor, controlled input, user action, product behavior, backend operation, persistent result, and demonstrated benefit. A gap in that chain remains a gap in the report. Classification Meaning --- --- Verified An artifact or controlled observation directly supports the statement Inference An interpretation that needs additional evidence Missing The required evidence has not been captured or reviewed A successful response does not establish persistence. A model statement does not establish a tool operation. An object appearing in a shared interface does not establish ownership or another account's access. ## Evidence handling"
+  },
+  {
+   "id": "gh:Josh-Shultis/RESEARCH-METHOD.md#1",
+   "title": "Research method",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/RESEARCH-METHOD.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Preserve originals. Analyze copies and record source filenames, hashes, timestamps with timezones, account labels, and relevant object/request IDs. Connect artifacts using content and identifiers rather than timestamp proximity alone. Keep negative results and conflicting observations. For suspected data transfer, establish source and destination access separately and verify the receiving account can read the resulting data. For confirmation claims, record exactly what the user requested and what the interface displayed. ## Public research examples Use synthetic data or material explicitly authorized for release. Include:"
+  },
+  {
+   "id": "gh:Josh-Shultis/RESEARCH-METHOD.md#2",
+   "title": "Research method",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/RESEARCH-METHOD.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "1. The question and scope. 2. Environment and dependency versions. 3. Controls and the single variable being tested. 4. Recorded observations with artifact references. 5. Narrow conclusion, limitations, and negative results. 6. Disclosure status with a primary public link when available. Never publish credentials, session data, private reports, or another person's account information. Sanitizing a current file does not sanitize its Git history. ## Tooling and attribution Automated checks assist review; they do not prove impact or replace inspection of evidence. Describe AI assistance and third-party components when they materially affect the work, and explain the implementation choices I can independently defend."
+  },
+  {
+   "id": "gh:Josh-Shultis/RESEARCH-METHOD.md#3",
+   "title": "Research method",
+   "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/RESEARCH-METHOD.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Vendor recognition, bounty payments, CVEs, and remediation claims belong in a portfolio only when supporting records can be cited or appropriately shared. A later failed test alone does not prove a patch."
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#0",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Offline Security RAG Investigation Demo — Synthetic Evidence This public repository is a reproducible offline demonstration of a controlled synthetic security investigation, including a vulnerable mock, fixed control, source-linked artifacts, and regression tests. It is a demonstration, not the private production research workspace. ![Validate synthetic investigation (https://github.com/Josh-Shultis/security-rag-demo/actions/workflows/validate.yml/badge.svg)](https://github.com/Josh-Shultis/security-rag-demo/actions/workflows/validate.yml) This is a public, offline demo of how I work a security case from a precise question to the decisive artifact, a control, and a fix. It uses a deliberately vulnerable in-memory mock and synthetic evidence so the full chain can be reviewed without exposing private vendor material. ## What this demonstrates"
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#1",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "- A controlled security test with one clear question. - A vulnerable path and a fixed control using the same note and requester. - Evidence traced back to exact source files, SHA-256 values, artifact IDs, and chunk IDs. - Regression tests that verify the vulnerable and fixed behavior. - A local workflow that runs without a model, API key, vendor account, or network connection. The point of the demo is not the mock bug itself. The point is to make the investigation reviewable end to end. ## Try it in five minutes Requires Python 3.11+ and Git. text git clone https://github.com/Josh-Shultis/security-rag-demo.git cd security-rag-demo python -m venv .venv Windows PowerShell: powershell .\\.venv\\Scripts\\python.exe -m pip install -e . .\\.venv\\Scripts\\python.exe -m security_rag.investigation Linux or macOS: sh .venv/bin/python -m pip install -e . .venv/bin/python -m security_rag.investigation"
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#2",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The investigation prints the decisive fixture, its full SHA-256, the indexed artifact ID, the retrieved chunk ID, the controls, and the final narrow conclusion. To run the separate retrieval smoke demo and tests: powershell .\\.venv\\Scripts\\python.exe -m security_rag.demo .\\.venv\\Scripts\\python.exe -m pip install -e '.[test]' .\\.venv\\Scripts\\python.exe -m pytest -q On Linux or macOS, replace .\\.venv\\Scripts\\python.exe with .venv/bin/python . The demos use temporary data roots and do not touch an existing SECURITY_RAG_ROOT . ## The investigation Question: Can simulated Account A read Account B's owner-only note by guessing its ID? The case study (docs/CASE-STUDY.md) walks through the role, request, vulnerable operation, result, fixed control, source files, and conclusion."
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#3",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The decisive artifact is 03_vulnerable_response.json (src/security_rag/fixtures/SYNTH-001/03_vulnerable_response.json). The runner regenerates the result from the mock, checks it against the tracked fixture, ingests the evidence, retrieves the synthetic canary, and verifies that the indexed result points back to the same source bytes. That produces a review path like this: text security question - controlled request - observed response - source artifact - SHA-256 / artifact ID / chunk ID - fixed control - regression test ## What to review in the code"
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#4",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Area Where to review --- --- Deliberate ownership bug and fixed control mock_notes.py (src/security_rag/mock_notes.py) Fixture verification, ingestion, retrieval, and source-hash check investigation.py (src/security_rag/investigation.py) Case-scoped search and source-linked indexing store.py (src/security_rag/store.py) Redaction rules and safe path handling security.py (src/security_rag/security.py) Offline and regression checks tests/ (tests/) ## Walkthrough Watch the three-minute walkthrough (media/walkthrough.mp4). The narration script and exact scene timings are in docs/WALKTHROUGH.md (docs/WALKTHROUGH.md). The script is written in first person so I can record a replacement narration in my own voice without changing the technical content. ## Scope"
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#5",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "This repository is a curated public export. The case is synthetic and the vulnerable service is a local mock. It does not represent a finding in a real product. The original Security RAG project and private research evidence remain private. No raw Burp or HAR captures, authenticated sessions, or vendor report material belong in this repository. The retrieval engine is a single-user research tool. Case filters are retrieval controls, not multi-user authorization. Its semantic mode uses sparse local term weights rather than a neural embedding model. ## Authorship I developed the private Security RAG project as part of my research workflow. Codex assisted with parts of this public export, the mock investigation, tests, documentation, and walkthrough. The security question, evidence standard, case framing, and final conclusions are decisions I can explain and defend independently."
+  },
+  {
+   "id": "gh:security-rag-demo/README.md#6",
+   "title": "Security RAG demo",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The release review (docs/RELEASE-REVIEW.md) records the checks performed before publication. MIT licensed. Runtime code uses the Python standard library; pytest is an optional test dependency."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/CASE-STUDY.md#0",
+   "title": "Security RAG demo: case study",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/CASE-STUDY.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Case study: owner-only note in a mock service This is a controlled, synthetic investigation. Account A and Account B are simulated string identities inside mock_notes.py (../src/security_rag/mock_notes.py). There are no real accounts, network requests, vendor systems, or private records. ## Question and test Can Account A obtain Account B's owner-only note by supplying its ID? The attacker-controlled input in this mock is the requested note ID, SYNTH-NOTE-B-1 . The prerequisite is that Account A knows that ID. The independent variable is whether the read method checks ownership. The note and requester stay the same."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/CASE-STUDY.md#1",
+   "title": "Security RAG demo: case study",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/CASE-STUDY.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Stage Direct source --- --- Account B owns the owner-only note 01_owner_state.json (../src/security_rag/fixtures/SYNTH-001/01_owner_state.json) and mock initialization Account A requests that note 02_attacker_request.json (../src/security_rag/fixtures/SYNTH-001/02_attacker_request.json) Deliberately vulnerable method returns status 200 and SYNTH-CANARY-B-7 03_vulnerable_response.json (../src/security_rag/fixtures/SYNTH-001/03_vulnerable_response.json) Fixed method returns 403 to Account A 04_fixed_response.json (../src/security_rag/fixtures/SYNTH-001/04_fixed_response.json) Fixed method still returns 200 to owner Account B 05_owner_control.json (../src/security_rag/fixtures/SYNTH-001/05_owner_control.json) Unknown note returns 404 06_missing_note_control.json (../src/security_rag/fixtures/SYNTH-001/06_missing_note_control.json)"
+  },
+  {
+   "id": "gh:security-rag-demo/docs/CASE-STUDY.md#2",
+   "title": "Security RAG demo: case study",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/CASE-STUDY.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The runner regenerates each result from the mock and compares it to the tracked fixture. It copies those fixtures into a fresh temporary Security RAG root, ingests them, searches for the canary, and verifies the decisive search hit against the source file's SHA-256 and indexed artifact ID. The JSON output includes the chunk ID so a reviewer can trace conclusion → retrieval hit → indexed artifact → exact supplied file . ## Conclusion Verified in this mock: the vulnerable method returns Account B's canary to simulated Account A. The method has no ownership check. The fixed method rejects that same read with 403 and still permits Account B to read its own note. The missing-note 404 is a separate negative control; it is not evidence that ownership was checked."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/CASE-STUDY.md#3",
+   "title": "Security RAG demo: case study",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/CASE-STUDY.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Limits: this demonstrates a deliberate bug and its regression test in our local mock only. It does not prove a real product vulnerability, real account identity, a real ACL, exploitability beyond this model, or source authenticity beyond supplied fixture bytes. Security RAG retrieves and links evidence; the human researcher makes the security judgment. The stronger test for a real case would require native source ownership/ACL evidence, the exact authenticated requester, a captured request and successful response, a persistent or directly observable destination, and an attacker-side read. Those artifacts are deliberately absent here."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/WALKTHROUGH.md#0",
+   "title": "Security RAG demo: walkthrough",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/WALKTHROUGH.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Three-minute walkthrough script The current video uses a synthetic narrator. This script is written in first person so I can replace that narration with my own voice later without changing the technical content. ## Scene 1 — What this project is This is Security RAG, a local tool I use to keep security conclusions tied back to the evidence that supports them. For this public demo I built a completely synthetic case around a deliberately vulnerable note service. That gives me something I can show end to end without publishing any private vendor evidence. The demo runs locally. There is no API key, model account, vendor login, or network dependency. It builds a temporary evidence index, runs the case, and removes the temporary data when it is done. ## Scene 2 — The question"
+  },
+  {
+   "id": "gh:security-rag-demo/docs/WALKTHROUGH.md#1",
+   "title": "Security RAG demo: walkthrough",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/WALKTHROUGH.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The test is simple: can simulated Account A read an owner-only note that belongs to simulated Account B if Account A knows the note ID? I keep the note, requester, and target ID the same. The thing I change is the authorization check. The vulnerable method looks up the note and returns it without checking the owner. The fixed method checks ownership before returning the note. Because this is a local mock, the account identities are just controlled strings. The point is the test design, not pretending these are real accounts. ## Scene 3 — What proves the behavior The request fixture shows Account A asking for Account B's note. The vulnerable response returns HTTP 200 and contains the synthetic canary from Account B's note."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/WALKTHROUGH.md#2",
+   "title": "Security RAG demo: walkthrough",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/WALKTHROUGH.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The runner regenerates that response from the code and checks it against the tracked fixture before the evidence is indexed. So I am not asking the reviewer to trust a screenshot or a summary. They can inspect the request, the response, and the code that produced it. ## Scene 4 — Trace the conclusion back to evidence This is the part I care about most. Security RAG ingests the supplied artifacts, finds the canary, and returns the exact source file, SHA-256, artifact ID, and chunk ID. The runner then hashes the source file independently and checks that the indexed result points back to those same bytes. That gives me a chain from the conclusion back to the original evidence instead of relying on whatever an AI model says happened. The hash proves which bytes were used in this demo. It does not prove that the contents are true just because they have a hash. ## Scene 5 — Controls and fix"
+  },
+  {
+   "id": "gh:security-rag-demo/docs/WALKTHROUGH.md#3",
+   "title": "Security RAG demo: walkthrough",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/WALKTHROUGH.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "The fixed method returns 403 to Account A for the same note. The owner control still returns 200 to Account B, so the fix did not simply break all reads. I also test an unknown note, which returns 404. I treat that as a separate control, not as proof that authorization is working. The conclusion stays narrow: the vulnerable version exposes the canary in this controlled mock, and the ownership check blocks that same read. ## Scene 6 — Why I built it this way This is basically how I try to work real security cases: narrow the question, preserve the original artifacts, keep exact IDs and timestamps, test a control, and separate what I observed from what I am only inferring. The public repository contains synthetic fixtures and selected retrieval code only. My private research history, Burp captures, HAR files, and vendor reports stay private."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/WALKTHROUGH.md#4",
+   "title": "Security RAG demo: walkthrough",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/WALKTHROUGH.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Codex helped with parts of the public export, tests, documentation, and walkthrough. I still make the final call on what the evidence supports, what remains unproven, and how the case should be framed. What I want a reviewer to see here is not a flashy mock vulnerability. It is the way I make a security conclusion traceable and reviewable."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/RELEASE-REVIEW.md#0",
+   "title": "Security RAG demo: release review",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/RELEASE-REVIEW.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Public release review Reviewed on 2026-10-04 (America/Denver). This review covers this clean export , not permission to expose the private Security RAG repository. ## Git history and scope - Source: selected app/security_rag files from private security-rag branch hardening-v1 at f42daba538d4fd2e08a11ed68ebafacbf186626f . - Public destination: new security-rag-demo repository with a fresh history. No private commit, branch, tag, or full repository snapshot is included. - Added for this release: the in-memory mock, synthetic fixtures, investigation runner, focused tests, case study, walkthrough, and generic publication check. - The private repository remains private. Its complete history was not cleared for publication and must not be made public as a shortcut. ## Private data review"
+  },
+  {
+   "id": "gh:security-rag-demo/docs/RELEASE-REVIEW.md#1",
+   "title": "Security RAG demo: release review",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/RELEASE-REVIEW.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "- The committed fixture set contains six small synthetic JSON files under src/security_rag/fixtures/SYNTH-001/ . - No source captures, private report text, real case packages, databases, indexes, or local output bundles are included. - The generic publication check scans proposed Git files for blocked evidence paths/types, selected credential patterns, personal email addresses, and user-home paths. It reported 0 blockers before initial publication. - A second targeted text search found only the safety checker's own pattern definitions. The video was rendered from the documented script and synthetic slides; its metadata contained only standard container/encoder fields. A representative frame was inspected. - These checks are limited. They cannot certify every possible secret or permission to disclose material. The source allowlist and new history are the main boundary."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/RELEASE-REVIEW.md#2",
+   "title": "Security RAG demo: release review",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/RELEASE-REVIEW.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "## Installation, tests, and dependencies"
+  },
+  {
+   "id": "gh:security-rag-demo/docs/RELEASE-REVIEW.md#3",
+   "title": "Security RAG demo: release review",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/RELEASE-REVIEW.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "- A fresh Windows Python 3.14 virtual environment installed a wheel built from this export. The investigation ran from outside the source checkout, confirming that its six fixture files were packaged. - Eight focused tests passed locally, including the vulnerable and fixed paths, fixture-tamper rejection, offline operation, source-hash linkage, and preservation of an existing data root. - The two-case retrieval demo and publication checker are included in CI for Windows and Ubuntu on Python 3.11 and 3.13. Read the actual workflow result before claiming that matrix passed. - Runtime dependencies: none beyond Python's standard library . Optional tests use pytest (https://github.com/pytest-dev/pytest/blob/main/LICENSE), which is MIT licensed. Build isolation uses setuptools (https://github.com/pypa/setuptools/blob/main/LICENSE) and wheel ; these are build tools, not runtime imports. Pillow, ffmpeg, and Windows SAPI were used only to render the optional video. - The project carries an MIT license. The private engine's earlier authorship and AI-assistance history were not independently inventoried; the release-specific Codex assistance is disclosed in the README and walkthrough."
+  },
+  {
+   "id": "gh:security-rag-demo/docs/RELEASE-REVIEW.md#4",
+   "title": "Security RAG demo: release review",
+   "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/RELEASE-REVIEW.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "## Limits The mock's Account A and Account B are simulated identities. Fixture status 200 and 403 are results of the mock methods, not network captures. The source hash links bytes within this demonstration and does not prove vendor behavior or evidence authority. This is a single-user prototype, not a multi-user evidence service or a validated prompt-injection defense."
+  },
+  {
+   "id": "gh:evidence-ledger/README.md#0",
+   "title": "Evidence Ledger",
+   "url": "https://github.com/Josh-Shultis/evidence-ledger/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "# Security Report Evidence Deduplication & Bundle-Curation Tool Evidence Ledger is a local Python utility for hashing artifacts, comparing report versions, preserving distinct evidence, and building review bundles with explicit manual-review states. It is a focused curation tool, not the main Security RAG platform. ![Validate synthetic portfolio (https://github.com/Josh-Shultis/evidence-ledger/actions/workflows/validate.yml/badge.svg)](https://github.com/Josh-Shultis/evidence-ledger/actions/workflows/validate.yml) Evidence Ledger is a local Python tool for organizing security-report evidence without silently throwing away important differences between files."
+  },
+  {
+   "id": "gh:evidence-ledger/README.md#1",
+   "title": "Evidence Ledger",
+   "url": "https://github.com/Josh-Shultis/evidence-ledger/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "I built it because real research folders get messy fast: multiple report drafts, repeated filenames, revised screenshots, exported PDFs, and several files tied to the same ticket. A filename or ticket number is not enough to decide that two artifacts are the same. ## What this demonstrates - Exact file identity with SHA-256. - Report-version comparison using extracted text. - Evidence deduplication only when the underlying bytes are identical. - Manual-review states when the tool cannot make a safe choice. - Copy-based bundle creation that leaves the original evidence untouched. - Manifests and diagnostics that show why each file was selected or kept separate. The public example is entirely synthetic. ## Try the synthetic example Requires Python 3.11 or later. Windows PowerShell:"
+  },
+  {
+   "id": "gh:evidence-ledger/README.md#2",
+   "title": "Evidence Ledger",
+   "url": "https://github.com/Josh-Shultis/evidence-ledger/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "powershell python -m venv .venv .\\.venv\\Scripts\\python.exe -m pip install -e . .\\.venv\\Scripts\\vrp-curate.exe --roots examples/corpus --tickets examples/tickets.synthetic.json --dry-run Linux or macOS: sh python3 -m venv .venv .venv/bin/python -m pip install -e . .venv/bin/vrp-curate --roots examples/corpus --tickets examples/tickets.synthetic.json --dry-run The synthetic corpus contains one case with an eligible report and multiple distinct supporting artifacts. A second case deliberately has no eligible lead report so the tool takes the NEEDS_MANUAL_REVIEW path instead of inventing a choice. No model, API key, vendor account, or real evidence is required. ## Build a bundle Use a new absolute output directory outside this repository and outside every other Git checkout:"
+  },
+  {
+   "id": "gh:evidence-ledger/README.md#3",
+   "title": "Evidence Ledger",
+   "url": "https://github.com/Josh-Shultis/evidence-ledger/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "sh vrp-curate \\ --roots examples/corpus \\ --tickets examples/tickets.synthetic.json \\ --output /absolute/local/path/evidence-ledger-demo-001 The build writes: - curation_result.json - manifest.csv - dedupe_diagnostics.csv - copied selected artifacts Copied files are nested under their source SHA-256, so different files with the same filename cannot overwrite each other. The tool does not hardlink to originals and does not overwrite an existing output directory. An interrupted or failed build leaves .incomplete , which is intentionally not treated as a completed bundle. ## Review the implementation"
+  },
+  {
+   "id": "gh:evidence-ledger/README.md#4",
+   "title": "Evidence Ledger",
+   "url": "https://github.com/Josh-Shultis/evidence-ledger/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "Question Where to look --- --- Which report can lead a case? is_report_like , is_reviewer_safe , and assess_report_candidate in src/vrp_report_curation/curator.py When are report versions collapsed? dedupe_report_candidates and tests/test_curator.py When is evidence collapsed? dedupe_evidence — identical SHA-256 only How are originals protected? copy_preserving_source , output-root checks, and manifest.csv What is kept for human review? top_10 , ambiguous_files , and NEEDS_MANUAL_REVIEW in the JSON result ## Why this matters for security research The tool is deliberately conservative. If two files are different, it keeps that difference visible. If report selection is ambiguous, it stops and asks for human review."
+  },
+  {
+   "id": "gh:evidence-ledger/README.md#5",
+   "title": "Evidence Ledger",
+   "url": "https://github.com/Josh-Shultis/evidence-ledger/blob/HEAD/README.md",
+   "source": "github.com/Josh-Shultis",
+   "text": "That matters because evidence handling can change the conclusion of a case. A newer draft is not automatically a better report, two files with the same name are not automatically duplicates, and a hash proves byte identity rather than truth or importance. ## Scope This is a single-user local research aid. PDF and DOCX text extraction can miss layout details, and report selection still requires human review. The tool does not decide whether a vendor finding is valid or what severity it deserves. Keep raw Burp captures, HAR files, real reports, generated bundles, credentials, and other originals outside all Git checkouts. The publication checker and .gitignore are additional safeguards, not substitutes for reviewing what is staged before a public push. ## License MIT; see LICENSE (LICENSE)."
+  }
+ ]
+}

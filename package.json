@@ -1,0 +1,30 @@
+{
+  "name": "shultislabs-ask-agent",
+  "version": "1.0.0",
+  "description": "Ask ShultisLabs — public, citation-grounded research guide built on Cloudflare Agents SDK, Workers AI and Durable Objects.",
+  "scripts": {
+    "build:corpus": "node scripts/build-corpus.mjs",
+    "build:static": "node scripts/gen-static.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run build:static && npm run typecheck && npm test && wrangler deploy --dry-run --outdir dist",
+    "dev": "npm run build:static && wrangler dev",
+    "deploy": "npm run build:static && wrangler deploy"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/ai-chat": "^0.12.6",
+    "agents": "^0.36.0",
+    "ai": "^7.1.4",
+    "workers-ai-provider": "^4.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261209.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  },
+  "private": false
+}

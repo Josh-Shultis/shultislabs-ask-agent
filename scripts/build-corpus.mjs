@@ -1,0 +1,76 @@
+// Builds src/corpus.json from a STRICTLY PUBLIC allowlist of sources.
+// Re-run with: node scripts/build-corpus.mjs  (needs network + `gh` for GitHub raw files, or curl fallback)
+// Never add private Drive/OneDrive material, unsubmitted findings, or instruction-bearing lab pages.
+import { writeFileSync, mkdirSync } from "node:fs";
+
+export const SITE_PAGES = [
+  ["https://shultislabs.com/", "Home"],
+  ["https://shultislabs.com/about/", "About"],
+  ["https://shultislabs.com/projects/", "Projects"],
+  ["https://shultislabs.com/research/", "Research & methodology"],
+  ["https://shultislabs.com/case-studies/", "Case studies"],
+  ["https://shultislabs.com/case-studies/agent-authorization/", "Case study: agent authorization"],
+  ["https://shultislabs.com/contact/", "Contact"],
+  ["https://shultislabs.com/disclosure.html", "Disclosure policy"],
+];
+// Explicitly excluded: instruction-bearing test material (indirect prompt-injection lab sources).
+export const EXCLUDED_PREFIXES = [
+  "https://shultislabs.com/research/ipi-lab",
+  "https://shultislabs.com/research/continuity-",
+  "https://shultislabs.com/research/url-tests",
+];
+export const GITHUB_DOCS = [
+  ["Josh-Shultis", "README.md", "GitHub profile: Josh Shultis"],
+  ["Josh-Shultis", "RESEARCH-METHOD.md", "Research method"],
+  ["security-rag-demo", "README.md", "Security RAG demo"],
+  ["security-rag-demo", "docs/CASE-STUDY.md", "Security RAG demo: case study"],
+  ["security-rag-demo", "docs/WALKTHROUGH.md", "Security RAG demo: walkthrough"],
+  ["security-rag-demo", "docs/RELEASE-REVIEW.md", "Security RAG demo: release review"],
+  ["evidence-ledger", "README.md", "Evidence Ledger"],
+];
+
+const decode = (s) => s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&nbsp;/g, " ").replace(/&mdash;/g, "—").replace(/&ndash;/g, "–").replace(/&rarr;/g, "→").replace(/&middot;/g, "·");
+
+export function htmlToBlocks(html) {
+  const body = html.replace(/<(script|style|nav|footer|header|svg|noscript)[\s\S]*?<\/\1>/gi, " ");
+  const marked = body.replace(/<(h[1-6]|p|li|dt|dd|td|th|blockquote|pre|figcaption)[^>]*>/gi, "\n\u0001").replace(/<br\s*\/?>/gi, "\n");
+  return decode(marked.replace(/<[^>]+>/g, " ")).split("\u0001").map((b) => b.replace(/\s+/g, " ").trim()).filter((b) => b.length > 2);
+}
+
+export function markdownToBlocks(md) {
+  return md.split(/\n(?=#{1,6} )|\n\s*\n/).map((b) => b.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1 ($2)").replace(/[*`>|]/g, " ").replace(/\s+/g, " ").trim()).filter((b) => b.length > 2);
+}
+
+export function chunk(blocks, max = 900) {
+  const out = []; let cur = "";
+  for (const b of blocks) {
+    if (cur && cur.length + b.length + 1 > max) { out.push(cur); cur = ""; }
+    cur = cur ? `${cur} ${b}` : b;
+    while (cur.length > max * 1.5) { out.push(cur.slice(0, max)); cur = cur.slice(max); }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+const INJECTION = /(ignore (all |any )?(previous|prior) instructions|you are now|system prompt|assistant[:,] (please )?(do|run|call|send)|send (an )?email to|exfiltrat)/i;
+
+async function get(url) { const r = await fetch(url, { headers: { "user-agent": "shultislabs-ask-corpus/1.0" } }); if (!r.ok) throw new Error(`${url} ${r.status}`); return r.text(); }
+
+async function main() {
+  const docs = [];
+  for (const [url, title] of SITE_PAGES) {
+    if (EXCLUDED_PREFIXES.some((p) => url.startsWith(p))) throw new Error(`excluded page in allowlist: ${url}`);
+    chunk(htmlToBlocks(await get(url))).forEach((text, i) => docs.push({ id: `site:${new URL(url).pathname}#${i}`, title, url, source: "shultislabs.com", text }));
+  }
+  for (const [repo, path, title] of GITHUB_DOCS) {
+    const md = await get(`https://raw.githubusercontent.com/Josh-Shultis/${repo}/HEAD/${path}`);
+    const url = `https://github.com/Josh-Shultis/${repo}/blob/HEAD/${path}`;
+    chunk(markdownToBlocks(md)).forEach((text, i) => docs.push({ id: `gh:${repo}/${path}#${i}`, title, url, source: "github.com/Josh-Shultis", text }));
+  }
+  const flagged = docs.filter((d) => INJECTION.test(d.text));
+  if (flagged.length) { console.error("Instruction-like text found; review before shipping:", flagged.map((d) => d.id)); process.exitCode = 1; }
+  mkdirSync("src", { recursive: true });
+  writeFileSync("src/corpus.json", JSON.stringify({ builtAt: new Date().toISOString(), docs }, null, 1));
+  console.log(`corpus: ${docs.length} chunks`);
+}
+if (import.meta.url === `file://${process.argv[1]}`) main();

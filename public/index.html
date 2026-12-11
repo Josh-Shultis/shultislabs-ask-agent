@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask ShultisLabs — Public Research Guide</title>
+<meta name="description" content="Ask about Josh Shultis's public AI-security research, evidence-first methodology and open-source contributions. Answers are grounded in public sources with citations.">
+<link rel="icon" href="/brand/s-mark.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090b;--panel:#0d1114;--panel2:#11171b;--line:#1d272d;--text:#dfe7ea;--muted:#8a9aa2;--g:#19f27a;--g2:#0fbf5f;--gdim:rgba(25,242,122,.12)}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,rgba(25,242,122,.08),transparent 60%),linear-gradient(var(--bg),var(--bg));color:var(--text);font:15px/1.6 "Space Grotesk",system-ui,sans-serif;display:flex;flex-direction:column}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(25,242,122,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(25,242,122,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(#000,transparent 70%)}
+a{color:var(--g)}
+header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--line);background:rgba(7,9,11,.85);backdrop-filter:blur(8px);position:sticky;top:0;z-index:2}
+header img{width:38px;height:38px;border-radius:9px;box-shadow:0 0 18px rgba(25,242,122,.35)}
+.brand{font-family:Orbitron,sans-serif;font-weight:800;letter-spacing:.08em;font-size:15px}
+.brand small{display:block;font:600 10px/1.2 "JetBrains Mono",monospace;color:var(--g);letter-spacing:.18em}
+header nav{margin-left:auto;display:flex;gap:16px;font-size:13px}header nav a{color:var(--muted);text-decoration:none}header nav a:hover{color:var(--g)}
+main{flex:1;width:100%;max-width:860px;margin:0 auto;padding:22px 18px 8px;display:flex;flex-direction:column;position:relative;z-index:1}
+.hero{text-align:center;padding:18px 0 8px}
+.hero img{width:min(420px,90%);border-radius:14px;border:1px solid var(--line);box-shadow:0 0 60px rgba(25,242,122,.12)}
+.hero h1{font-family:Orbitron,sans-serif;font-size:22px;letter-spacing:.06em;margin:16px 0 4px}
+.hero p{color:var(--muted);margin:0 auto;max-width:600px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 6px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--g);background:var(--gdim)}
+#log{display:flex;flex-direction:column;gap:14px;padding:10px 0 18px}
+.msg{max-width:92%;padding:12px 15px;border-radius:12px;border:1px solid var(--line);background:var(--panel);white-space:normal;word-wrap:break-word}
+.msg.user{align-self:flex-end;background:var(--panel2);border-color:#24323a}
+.msg.bot{align-self:flex-start;border-left:3px solid var(--g)}
+.msg.bot p{margin:.3em 0}.msg ul{margin:.3em 0;padding-left:1.2em}
+.msg code{font-family:"JetBrains Mono",monospace;font-size:12.5px;background:#0a0f12;border:1px solid var(--line);padding:1px 5px;border-radius:5px;color:#9ff7c4}
+.status{font:12px "JetBrains Mono",monospace;color:var(--g);opacity:.85}
+.sources{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px}
+.sources b{font:600 10.5px "JetBrains Mono",monospace;letter-spacing:.14em;color:var(--muted)}
+.sources a{display:inline-block;margin:3px 8px 0 0;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:2px 8px;background:#0a0f12}
+.sources a:hover{border-color:var(--g)}
+form{position:sticky;bottom:0;display:flex;gap:10px;padding:12px 0 16px;background:linear-gradient(transparent,var(--bg) 30%)}
+textarea{flex:1;resize:none;min-height:50px;max-height:160px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;outline:none}
+textarea:focus{border-color:var(--g);box-shadow:0 0 0 3px var(--gdim)}
+button.send{background:linear-gradient(var(--g),var(--g2));color:#03140a;border:0;border-radius:12px;padding:0 20px;font:700 13px Orbitron,sans-serif;letter-spacing:.08em;cursor:pointer}
+button.send:disabled{opacity:.45;cursor:wait}
+footer{text-align:center;color:var(--muted);font-size:11.5px;padding:0 16px 14px;font-family:"JetBrains Mono",monospace}
+body.embed header nav,body.embed .hero img,body.embed footer{display:none}body.embed .hero{padding:4px 0}body.embed .hero h1{font-size:16px}
+@media(max-width:600px){header nav{display:none}.hero h1{font-size:18px}}
+</style>
+</head>
+<body>
+<header><img src="/brand/s-mark.webp" alt=""><div class="brand">SHULTISLABS<small>ASK · RESEARCH GUIDE</small></div>
+<nav><a href="https://shultislabs.com/">Portfolio</a><a href="https://shultislabs.com/research/">Method</a><a href="https://github.com/Josh-Shultis">GitHub</a><a href="https://shultislabs.com/contact/">Contact</a></nav></header>
+<main>
+<section class="hero" id="hero">
+<img src="/brand/owl.webp" alt="ShultisLabs cybernetic owl logo" width="640" height="360">
+<h1>Ask about the research</h1>
+<p>A grounded guide to Josh Shultis's public AI-security work. Every answer cites public sources — shultislabs.com and public GitHub repositories. Private or undisclosed findings are out of scope by design.</p>
+<div class="chips">
+<button class="chip">What does Josh research?</button>
+<button class="chip">Explain VERIFIED vs INFERENCE</button>
+<button class="chip">What was the MCP servers contribution?</button>
+<button class="chip">Walk me through the Security RAG demo</button>
+<button class="chip">I'd like to contact Josh about a role</button>
+</div>
+</section>
+<div id="log" aria-live="polite"></div>
+<form id="f"><textarea id="q" rows="1" maxlength="2000" placeholder="Ask about methods, projects, contributions, or how to work with Josh…" aria-label="Your question"></textarea><button class="send" id="s">ASK</button></form>
+</main>
+<footer>Answers come from public sources only and may be imperfect — follow the citations. Built on Cloudflare Agents · Workers AI · Durable Objects.</footer>
+<script>
+(function(){
+  if (new URLSearchParams(location.search).has("embed")) document.body.classList.add("embed");
+  var log=document.getElementById("log"),f=document.getElementById("f"),q=document.getElementById("q"),s=document.getElementById("s"),hero=document.getElementById("hero");
+  var history=[];
+  function esc(t){return t.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function safeUrl(u){try{var x=new URL(u);return (x.protocol==="https:"||x.protocol==="mailto:")?x.href:null}catch(e){return null}}
+  function md(t){
+    var lines=esc(t).split(/\n/),out=[],inList=false;
+    lines.forEach(function(l){
+      l=l.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,function(m,a,u){var s=safeUrl(u.replace(/&amp;/g,"&"));return s?'<a href="'+esc(s)+'" target="_blank" rel="noopener noreferrer">'+a+'</a>':a})
+         .replace(/(^|[\s(])(https:\/\/[^\s<)]+)/g,function(m,p,u){return p+'<a href="'+u+'" target="_blank" rel="noopener noreferrer">'+u+'</a>'})
+         .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/`([^`]+)`/g,"<code>$1</code>");
+      var li=l.match(/^\s*(?:[-*•]|\d+\.)\s+(.*)/);
+      if(li){if(!inList){out.push("<ul>");inList=true}out.push("<li>"+li[1]+"</li>")}
+      else{if(inList){out.push("</ul>");inList=false}if(l.trim())out.push("<p>"+l+"</p>")}
+    });
+    if(inList)out.push("</ul>");return out.join("");
+  }
+  function add(role,html){var d=document.createElement("div");d.className="msg "+role;d.innerHTML=html;log.appendChild(d);d.scrollIntoView({block:"end",behavior:"smooth"});return d}
+  async function ask(text){
+    text=text.trim();if(!text)return;hero.style.display=document.body.classList.contains("embed")?"none":"";
+    add("user",esc(text));history.push({role:"user",content:text});q.value="";s.disabled=true;
+    var el=add("bot",'<span class="status">searching public sources…</span>'),reply="",sources=[],seen={};
+    try{
+      var r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({messages:history.slice(-10)})});
+      if(!r.ok){var e=await r.json().catch(function(){return{}});throw new Error(e.error||"Request failed ("+r.status+")")}
+      var rd=r.body.getReader(),dec=new TextDecoder(),buf="";
+      for(;;){var x=await rd.read();if(x.done)break;buf+=dec.decode(x.value,{stream:true});var parts=buf.split("\n");buf=parts.pop();
+        parts.forEach(function(line){if(!line)return;var ev;try{ev=JSON.parse(line)}catch(e){return}
+          if(ev.t==="text"){reply+=ev.d}
+          else if(ev.t==="tool"&&!reply){el.innerHTML='<span class="status">'+(ev.name==="submit_contact_inquiry"?"sending your inquiry…":ev.name==="get_methodology"?"loading methodology…":"searching public sources…")+'</span>';return}
+          else if(ev.t==="sources"){ev.items.forEach(function(i){if(!seen[i.url]&&safeUrl(i.url)){seen[i.url]=1;sources.push(i)}})}
+          else if(ev.t==="error"){reply+=(reply?"\n\n":"")+ev.d}
+          render();});
+      }
+    }catch(err){reply=reply||("⚠ "+err.message)}
+    render(true);history.push({role:"assistant",content:reply.slice(0,4000)});s.disabled=false;q.focus();
+    function render(final){var h=md(reply||"");if(sources.length&&(final||reply))h+='<div class="sources"><b>SOURCES</b><br>'+sources.slice(0,6).map(function(i){return '<a href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a>'}).join("")+"</div>";if(h)el.innerHTML=h;el.scrollIntoView({block:"end"})}
+  }
+  f.addEventListener("submit",function(e){e.preventDefault();if(!s.disabled)ask(q.value)});
+  q.addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();if(!s.disabled)ask(q.value)}});
+  document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){if(!s.disabled)ask(c.textContent)})});
+})();
+</script>
+</body>
+</html>
