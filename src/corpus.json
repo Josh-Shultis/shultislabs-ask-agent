@@ -1,5 +1,5 @@
 {
- "builtAt": "2027-01-01T18:00:55.504Z",
+ "builtAt": "2027-01-01T19:09:32.058Z",
  "docs": [
   {
    "id": "site:/#0",
@@ -307,7 +307,7 @@
    "title": "GitHub profile: Josh Shultis",
    "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
    "source": "github.com/Josh-Shultis",
-   "text": "# Josh Shultis AI & Application Security Researcher I evaluate AI agents and connected applications by comparing expected behavior with HTTP records and independently verified application state. I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I design controlled evaluations, direct AI-assisted development of evidence and test tooling, and validate results against source records. My earlier career includes 15+ years in field surveying and quality control. ShultisLabs (https://shultislabs.com) · LinkedIn (https://www.linkedin.com/in/josh-shultis) · Contact (mailto:joshshultis@gmail.com) ## Selected work"
+   "text": "# Josh Shultis AI & Application Security Researcher I evaluate AI agents and connected applications by comparing expected behavior with HTTP records and independently verified application state. I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I design controlled evaluations, direct AI-assisted development of evidence and test tooling, and validate results against source records. ShultisLabs (https://shultislabs.com) · LinkedIn (https://www.linkedin.com/in/josh-shultis) · Contact (mailto:joshshultis@gmail.com) ## Selected work"
   },
   {
    "id": "gh:Josh-Shultis/README.md#1",
@@ -328,7 +328,7 @@
    "title": "GitHub profile: Josh Shultis",
    "url": "https://github.com/Josh-Shultis/Josh-Shultis/blob/HEAD/README.md",
    "source": "github.com/Josh-Shultis",
-   "text": "### Google AI Vulnerability Reward Program · June 9, 2026 Google acknowledged that the Gemini Gems validation discrepancies and downstream tool effects I reported were known issues its product and safety teams were working on. Acknowledgment available on request. ## How I work I distinguish what the user requested, what the tool returned, and what actually changed. For state-changing actions, I verify persistence separately from authorization. I preserve originals, record what the evidence does not establish, and keep unpublished findings and private captures out of the portfolio. Available for work — Dec 27, 2026. Open to AI security, application security, product security, and security research roles."
+   "text": "### Google AI Vulnerability Reward Program · June 9, 2026 (acknowledgement only) Google acknowledged that the Gemini Gems validation discrepancies and downstream tool effects I reported were known issues its product and safety teams were working on. Acknowledgment available on request. ## How I work I distinguish what the user requested, what the tool returned, and what actually changed. For state-changing actions, I verify persistence separately from authorization. I preserve originals, record what the evidence does not establish, and keep unpublished findings and private captures out of the portfolio. Available for work. Open to AI security, application security, product security, and security research roles."
   },
   {
    "id": "gh:Josh-Shultis/RESEARCH-METHOD.md#0",
