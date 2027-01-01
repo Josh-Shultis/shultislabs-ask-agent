@@ -89,7 +89,17 @@ async function main() {
     const cleanedBlocks = markdownToBlocks(md).filter((b) => !/Windows filesystem access-boundary|read-hardening|MSRC|Google VRP|OpenAI Daybreak/i.test(b));
     chunk(cleanedBlocks).forEach((text, i) => docs.push({ id: `gh:${repo}/${path}#${i}`, title, url, source: "github.com/Josh-Shultis", text }));
   }
+  // Rebuild only after the corrected website is deployed.
   const safeDocs = filterBannedCorpus(docs);
+  const stalePattern = /qdrant|faiss|about 20|append[\s-]*only|never go to hosted|nothing reaches gold without|raw captures stay local/i;
+  const siteStale = safeDocs.filter((d) => d.source === "shultislabs.com" && stalePattern.test(d.text));
+  const labText = safeDocs.filter((d) => d.url === "https://shultislabs.com/work/research-lab/").map((d) => d.text).join(" ");
+  const required = ["local RAG over evidence and notes", "16 reusable agent workflow playbooks", "Every review decision is logged and committed to Git", "Raw evidence is analysed locally", "human approval before agent-proposed notes become shared project context"];
+  const missing = required.filter((phrase) => !labText.includes(phrase));
+  if (siteStale.length || missing.length) {
+    throw new Error(`Research lab corrections are not live; deploy the corrected site before rebuilding. Stale chunks: ${siteStale.map((d) => d.id).join(", ") || "none"}. Missing corrected phrases: ${missing.join(" | ") || "none"}.`);
+  }
+
   const flagged = safeDocs.filter((d) => INJECTION.test(d.text));
   if (flagged.length) { console.error("Instruction-like text found; review before shipping:", flagged.map((d) => d.id)); process.exitCode = 1; }
   mkdirSync("src", { recursive: true });
