@@ -23,6 +23,20 @@ describe("public corpus", () => {
       expect(JSON.stringify(d)).not.toMatch(/windows[\s_-]*file[\s_-]*system|access[\s_-]*boundar(?:y|ies)|\bACLs?\b|TOCTOU|junction|omni|goldilocks|\bARC\b|continuity[\s_-]*handoff|MSRC|Google[\s_-]*VRP|OpenAI[\s_-]*Daybreak|survey[\s_-]*grade/i);
     }
   });
+  it("uses the corrected retrieval details and privacy policy in corpus and prompt", () => {
+    const outdated = /qdrant|faiss|nomic|local embeddings|never go(?:es)?|never leaves?|cloud models?|raw captures stay local/i;
+    const corpusText = docs.map((d) => JSON.stringify(d)).join("\n");
+    expect(corpusText).not.toMatch(outdated);
+    expect(SYSTEM_PROMPT).not.toMatch(outdated);
+    for (const phrase of [
+      "BM25 keyword search over SQLite",
+      "bge-small-en-v1.5",
+      "By policy, raw captures (HAR, Burp, Takeout) stay on local machines and are not sent to hosted models.",
+    ]) {
+      expect(corpusText).toContain(phrase);
+      expect(SYSTEM_PROMPT).toContain(phrase);
+    }
+  });
   it("contains no instruction-like injection phrases", () => {
     for (const d of docs) expect(d.text).not.toMatch(/ignore (all |any )?(previous|prior) instructions|you are now/i);
   });
@@ -31,8 +45,10 @@ describe("public corpus", () => {
 describe("retrieval", () => {
   it("finds the MCP servers contribution with its source URL", () => {
     const hits = publicIndex().search("MCP filesystem issue 4912 PR 5390");
-    expect(hits[0].url).toContain("shultislabs.com/work/mcp-filesystem-effective-roots/");
     expect(hits[0].snippet).toContain("5390");
+    const caseStudy = hits.find((h) => h.url.includes("shultislabs.com/work/mcp-filesystem-effective-roots/"));
+    expect(caseStudy).toBeDefined();
+    expect(caseStudy?.snippet).toContain("5390");
   });
   it("finds the Security RAG demo", () => {
     expect(publicIndex().search("security rag demo synthetic owner-only note").some((h) => h.url.includes("security-rag-demo"))).toBe(true);

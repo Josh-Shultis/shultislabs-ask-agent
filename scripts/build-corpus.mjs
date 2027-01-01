@@ -89,7 +89,17 @@ async function main() {
     const cleanedBlocks = markdownToBlocks(md).filter((b) => !/Windows filesystem access-boundary|read-hardening|MSRC|Google VRP|OpenAI Daybreak/i.test(b));
     chunk(cleanedBlocks).forEach((text, i) => docs.push({ id: `gh:${repo}/${path}#${i}`, title, url, source: "github.com/Josh-Shultis", text }));
   }
+  // Rebuild only after the corrected website is deployed.
   const safeDocs = filterBannedCorpus(docs);
+  const stalePattern = /qdrant|faiss|nomic|local embeddings|never go(?:es)?|never leaves?|cloud models?|raw captures stay local/i;
+  const siteStale = safeDocs.filter((d) => stalePattern.test(JSON.stringify(d)));
+  const labText = safeDocs.filter((d) => d.url === "https://shultislabs.com/work/research-lab/").map((d) => d.text).join(" ");
+  const required = ["Security RAG retrieval defaults to BM25 keyword search over SQLite", "bge-small-en-v1.5 is an optional local dense model", "By policy, raw captures (HAR, Burp, Takeout) stay on local machines and are not sent to hosted models."];
+  const missing = required.filter((phrase) => !labText.includes(phrase));
+  if (siteStale.length || missing.length) {
+    throw new Error(`Research lab corrections are not live; deploy the corrected site before rebuilding. Stale chunks: ${siteStale.map((d) => d.id).join(", ") || "none"}. Missing corrected phrases: ${missing.join(" | ") || "none"}.`);
+  }
+
   const flagged = safeDocs.filter((d) => INJECTION.test(d.text));
   if (flagged.length) { console.error("Instruction-like text found; review before shipping:", flagged.map((d) => d.id)); process.exitCode = 1; }
   mkdirSync("src", { recursive: true });

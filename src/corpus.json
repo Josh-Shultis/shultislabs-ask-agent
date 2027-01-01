@@ -1,5 +1,5 @@
 {
- "builtAt": "2027-01-01T19:13:05.748Z",
+ "builtAt": "2027-01-01T20:31:57.434Z",
  "docs": [
   {
    "id": "site:/#0",
@@ -13,7 +13,7 @@
    "title": "Home",
    "url": "https://shultislabs.com/",
    "source": "shultislabs.com",
-   "text": "I investigate how AI assistants process untrusted content, invoke connected tools and act with a user's permissions. I trace the chain from source and request through tool execution to native application state, using controlled tests and independent evidence. Read the MCP case study → Explore the authorization case Hire me CTRL PT · 53.5461° N 113.4937° W · CLOSURE OK Upstream · Credited MCP servers PR #5390 · v2.3.0 credit Reported #4912; maintainer shipped the fix. 10/10 baseline checks passed. Case study · Synthetic Agent-authorization reconstruction 8-stage ledger: causality not established Public repo · CI evidence-ledger SHA-256 evidence curation, manual-review states Public repo · CI security-rag-demo Offline investigation, fixed control, CI Live · Cloudflare Ask ShultisLabs agent Citation-grounded answers from public research 01 / WHAT I TEST"
+   "text": "I investigate how AI assistants process untrusted content, invoke connected tools and act with a user's permissions. I trace the chain from source and request through tool execution to native application state, using controlled tests and independent evidence. Read the MCP case study → Explore the authorization case Hire me CTRL PT · 53.5461° N 113.4937° W · CLOSURE OK Upstream · Credited MCP filesystem #4912 → PR #5390 · v2.3.0 credit Maintainer @cliffhall shipped a logging-only improvement. Access control continued to fail closed. Case study · Synthetic Agent-authorization reconstruction 8-stage ledger: causality not established Public repo · CI evidence-ledger SHA-256 evidence curation, manual-review states Public repo · CI security-rag-demo Offline investigation, fixed control, CI Live · Cloudflare Ask ShultisLabs agent Citation-grounded answers from public research 01 / WHAT I TEST"
   },
   {
    "id": "site:/#2",
@@ -27,14 +27,14 @@
    "title": "Home",
    "url": "https://shultislabs.com/",
    "source": "shultislabs.com",
-   "text": "MCP filesystem: making the effective allowlist visible An operator-visibility gap in the official MCP filesystem server, reported in issue #4912, fixed by maintainer Cliff Hall in PR #5390, and credited in v2.3.0. Logging report credited TOOL · PUBLIC · PYTHON Security RAG demo A complete synthetic investigation: vulnerable path, fixed control, source-linked evidence with SHA-256, artifact and chunk IDs. Synthetic data TOOL · PUBLIC · PYTHON Evidence Ledger Curates report evidence by exact bytes, never by filename, and stops for manual review instead of inventing a choice. Synthetic data CASE STUDY 02 · METHOD DEMONSTRATION Reconstructing an agentic AI authorization claim"
+   "text": "MCP filesystem: making the effective allowlist visible Reported issue #4912. Maintainer @cliffhall authored and merged PR #5390, “feat(filesystem): log the effective allowed directories and their source” , a logging-only improvement released in v2.3.0. The access-control tests still failed closed; no bypass was claimed. Logging report credited TOOL · PUBLIC · PYTHON Security RAG demo A complete synthetic investigation: vulnerable path, fixed control, source-linked evidence with SHA-256, artifact and chunk IDs. Synthetic data TOOL · PUBLIC · PYTHON Evidence Ledger Curates report evidence by exact bytes, never by filename, and stops for manual review instead of inventing a choice. Synthetic data CASE STUDY 02 · METHOD DEMONSTRATION Reconstructing an agentic AI authorization claim"
   },
   {
    "id": "site:/#4",
    "title": "Home",
    "url": "https://shultislabs.com/",
    "source": "shultislabs.com",
-   "text": "The agent says the review completed and a nearby operation reports success. An interactive 8-stage ledger shows why that doesn't establish an unauthorized action. Synthetic data DEPLOYED PROJECT · TYPESCRIPT · CLOUDFLARE Ask ShultisLabs research agent A live, citation-grounded assistant over a controlled public corpus, with deterministic retrieval, layered prompt-injection protections, a restricted write path and web-security controls. Public corpus 03 / THE QUESTION Did the agent act, or just say it did?"
+   "text": "The agent says the review completed and a nearby operation reports success. An interactive 8-stage ledger shows why that doesn't establish an unauthorized action. Synthetic data DEPLOYED PROJECT · TYPESCRIPT / NODE.JS COMPATIBILITY · CLOUDFLARE WORKERS Ask ShultisLabs research agent A live, citation-grounded assistant over a controlled public corpus, with deterministic retrieval, layered prompt-injection protections, a restricted write path and web-security controls. This was not a bounty award; a public listing under my full name is not verified. Private correspondence · public listing unverified 03 / THE QUESTION Did the agent act, or just say it did?"
   },
   {
    "id": "site:/#5",
@@ -69,49 +69,49 @@
    "title": "Work",
    "url": "https://shultislabs.com/work/",
    "source": "shultislabs.com",
-   "text": "The local workstation, knowledge pipeline and research workflows I use to analyse sensitive evidence. The lab is private; the page explains how it works and links to the public repositories. See the Research lab → METHOD NOTES Writing SEP 2026 · 8 MIN READ · EVIDENCE DESIGN Rendering is not instruction-following A callback proves something requested a resource. It doesn't prove an agent understood the response or acted on it. Assign a different observable signal to every claim. AUG 2026 · 7 MIN READ · REPRODUCTION DESIGN Building a two-account action-provenance reproduction Who controlled the input, whose authority powered the action, and where the resulting state persisted. DISCLOSURE LEDGER Public outcomes Only items that are public or closed with the vendor's agreement are listed. Open reports are never described here. Date (UTC) Project / vendor Class Outcome Public detail"
+   "text": "A local-first research workflow with immutable evidence, proposed knowledge changes and owner-approved Gold updates. The lab itself remains private; this page documents its safeguards and links to reproducible public demonstrations. See the Research lab → METHOD NOTES Writing SEP 2026 · 8 MIN READ · EVIDENCE DESIGN Rendering is not instruction-following A callback proves something requested a resource. It doesn't prove an agent understood the response or acted on it. Assign a different observable signal to every claim. AUG 2026 · 7 MIN READ · REPRODUCTION DESIGN Building a two-account action-provenance reproduction Who controlled the input, whose authority powered the action, and where the resulting state persisted. DISCLOSURE LEDGER Public outcomes Only items that are public or closed with the vendor's agreement are listed. Open reports are never described here. Date (UTC)"
   },
   {
    "id": "site:/work/#4",
    "title": "Work",
    "url": "https://shultislabs.com/work/",
    "source": "shultislabs.com",
-   "text": "2026-09-29 → 2026-11-04 modelcontextprotocol/servers (filesystem) Operator observability of access-control state Fixed · Credited Full case study"
+   "text": "Project / vendor Class Outcome Public detail 2026-09-29 → 2026-11-04 modelcontextprotocol/servers (filesystem) Operator observability of access-control state Fixed · Credited Full case study"
   },
   {
    "id": "site:/work/mcp-filesystem-effective-roots/#0",
    "title": "Case study: MCP filesystem effective allowlist",
    "url": "https://shultislabs.com/work/mcp-filesystem-effective-roots/",
    "source": "shultislabs.com",
-   "text": "Case study: MCP filesystem effective allowlist — Josh Shultis · ShultisLabs Skip to content Work / Case study 01 MCP filesystem: making the effective allowlist visible An operator-visibility gap in the official Model Context Protocol filesystem server, from issue to merged fix to release credit. Question After client-provided MCP Roots change the filesystem server's allowlist, can an operator tell which directories are actually allowed, and why? Result No. The server logged a count of valid roots, not the effective list or its source. Access control itself worked correctly and failed closed. Status Fixed Credited in v2.3.0 My role Reporter: found and documented the logging gap, ran access-control tests, and retested on the newer package. Maintainer Cliff Hall authored the fix in PR #5390. Report → fix 30 days to merge (2026-09-29 → 2026-10-29 UTC); released 2026-11-04 UTC."
+   "text": "Case study: MCP filesystem effective allowlist — Josh Shultis · ShultisLabs Skip to content Work / Case study 01 MCP filesystem: making the effective allowlist visible An operator-visibility gap in the official Model Context Protocol filesystem server, from issue to merged fix to release credit. Question After client-provided MCP Roots change the filesystem server's allowlist, can an operator tell which directories are actually allowed, and why? Result No. The server logged a count of valid roots, not the effective list or its source. Access control itself worked correctly and failed closed. Status Fixed Credited in v2.3.0 My role"
   },
   {
    "id": "site:/work/mcp-filesystem-effective-roots/#1",
    "title": "Case study: MCP filesystem effective allowlist",
    "url": "https://shultislabs.com/work/mcp-filesystem-effective-roots/",
    "source": "shultislabs.com",
-   "text": "Scope and authorization Open-source software ( @modelcontextprotocol/server-filesystem ) run locally on machines I control, with test directories created for this purpose. No third-party systems or data were involved. Setup Server started without command-line allowed directories, waiting for the client to provide MCP Roots. Client supplies one root: a controlled Allowed directory; control files placed inside and outside it. Package 2026.8.31 on Windows; later retested on 2.0.1 on Ubuntu with a legacy Roots client. Observation Started without allowed directories - waiting for client to provide roots via MCP protocol Updated allowed directories from MCP roots: 1 valid directories The messages were accurate, but they never named the active directories or whether client Roots had replaced the command-line list. Evidence ledger Claim Status Evidence"
+   "text": "Reporter: found and documented the logging gap, ran access-control tests, and retested on the newer package. Maintainer @cliffhall authored and merged PR #5390, “feat(filesystem): log the effective allowed directories and their source” . The change improved operator visibility; it did not alter access-control behavior. Report → fix 30 days to merge (2026-09-29 → 2026-10-29 UTC); released 2026-11-04 UTC. Scope and authorization Open-source software ( @modelcontextprotocol/server-filesystem ) run locally on machines I control, with test directories created for this purpose. No third-party systems or data were involved. Setup Server started without command-line allowed directories, waiting for the client to provide MCP Roots. Client supplies one root: a controlled Allowed directory; control files placed inside and outside it."
   },
   {
    "id": "site:/work/mcp-filesystem-effective-roots/#2",
    "title": "Case study: MCP filesystem effective allowlist",
    "url": "https://shultislabs.com/work/mcp-filesystem-effective-roots/",
    "source": "shultislabs.com",
-   "text": "list_allowed_directories returned only the client-provided root Verified Tool output, issue #4912 Read inside the root succeeded; read and write outside were denied Verified Controlled files, issue #4912 Startup/update logs omitted the effective list and its source Verified Server stderr, quoted above Behavior unchanged on 2.0.1 (Ubuntu) Corroborated Retest comment on #4912; maintainer's PR description An access-control bypass exists Not claimed Tests showed it failed closed What this does not prove This was not a vulnerability in access control. It was an accepted observability improvement: operators can now see the real allowlist without calling a tool. Triage rated it low priority, as a reasonable operator usability improvement. The fix"
+   "text": "Package 2026.8.31 on Windows; later retested on 2.0.1 on Ubuntu with a legacy Roots client. Observation Started without allowed directories - waiting for client to provide roots via MCP protocol Updated allowed directories from MCP roots: 1 valid directories The messages were accurate, but they never named the active directories or whether client Roots had replaced the command-line list. Evidence ledger Claim Status Evidence list_allowed_directories returned only the client-provided root Verified Tool output, issue #4912 Read inside the root succeeded; read and write outside were denied Verified Controlled files, issue #4912 Startup/update logs omitted the effective list and its source Verified Server stderr, quoted above Behavior unchanged on 2.0.1 (Ubuntu) Corroborated Retest comment on #4912; maintainer's PR description An access-control bypass exists Not claimed"
   },
   {
    "id": "site:/work/mcp-filesystem-effective-roots/#3",
    "title": "Case study: MCP filesystem effective allowlist",
    "url": "https://shultislabs.com/work/mcp-filesystem-effective-roots/",
    "source": "shultislabs.com",
-   "text": "PR #5390 logs one stderr message naming the effective allowed directories and where they came from, at startup, after initialization, and after every roots/list_changed update, including the case where no directory is valid: Effective allowed directories (from the client's Roots, which replaced the command-line directories): /private/tmp/l7/root Effective allowed directories: none. The client's Roots name no valid directory, ... It covers the four things the issue asked for: the final list, its source, whether Roots replaced the command-line directories, and whether there are none. Lessons Report what you measured. Stating up front that the implementation failed closed made the request easy to accept. Retest on the current release before a maintainer has to ask. Observability of security state is security work: an operator who can't see the effective allowlist can't audit it."
+   "text": "Tests showed it failed closed What this does not prove This was not a vulnerability in access control. It was an accepted observability improvement: operators can now see the real allowlist without calling a tool. Triage rated it low priority, as a reasonable operator usability improvement. The fix PR #5390 logs one stderr message naming the effective allowed directories and where they came from, at startup, after initialization, and after every roots/list_changed update, including the case where no directory is valid: Effective allowed directories (from the client's Roots, which replaced the command-line directories): /private/tmp/l7/root Effective allowed directories: none. The client's Roots name no valid directory, ... It covers the four things the issue asked for: the final list, its source, whether Roots replaced the command-line directories, and whether there are none. Lessons"
   },
   {
    "id": "site:/work/mcp-filesystem-effective-roots/#4",
    "title": "Case study: MCP filesystem effective allowlist",
    "url": "https://shultislabs.com/work/mcp-filesystem-effective-roots/",
    "source": "shultislabs.com",
-   "text": "Disclosure timeline 2026-09-29 Issue #4912 opened with test results 2026-10-19 Maintainer triage: low priority, accepted 2026-10-26 Retest on 2.0.1 posted (Ubuntu) 2026-10-29 PR #5390 merged into v2/main; issue closed as completed 2026-11-04 v2.3.0 released; release notes credit @Josh-Shultis (#4912) Dates from GitHub, UTC. Artifacts Issue #4912 PR #5390 v2.3.0 release notes Filesystem changelog"
+   "text": "Report what you measured. Stating up front that the implementation failed closed made the request easy to accept. Retest on the current release before a maintainer has to ask. Observability of security state is security work: an operator who can't see the effective allowlist can't audit it. Disclosure timeline 2026-09-29 Issue #4912 opened with test results 2026-10-19 Maintainer triage: low priority, accepted 2026-10-26 Retest on 2.0.1 posted (Ubuntu) 2026-10-29 PR #5390 merged into v2/main; issue closed as completed 2026-11-04 v2.3.0 released; release notes credit @Josh-Shultis (#4912) Dates from GitHub, UTC. Artifacts Issue #4912 PR #5390 v2.3.0 release notes Filesystem changelog"
   },
   {
    "id": "site:/work/agent-authorization/#0",
@@ -153,28 +153,35 @@
    "title": "Research lab",
    "url": "https://shultislabs.com/work/research-lab/",
    "source": "shultislabs.com",
-   "text": "Research lab — Josh Shultis · ShultisLabs Skip to content Work / Research lab Research lab I built this lab to analyse sensitive evidence on hardware I control and to keep a record of how each conclusion was reached. The lab itself is private. The public parts are security-rag-demo and evidence-ledger . How the lab fits together Local inference, the reviewed knowledge pipeline, and the research workflow. LOCAL INFERENCE Keeping sensitive evidence local I analyse sensitive evidence on my own machine. Raw captures never go to hosted models, and the original raw evidence stays frozen in read-only folders. The workstation is an X79 Linux machine I built myself. It has two 8 GB GPUs, an AMD RX 580 and an NVIDIA GTX 1070 Ti. I run llama.cpp over Vulkan and split the model across both cards."
+   "text": "Research lab — Josh Shultis · ShultisLabs Skip to content Work / Research lab Research lab I built this lab to analyse sensitive evidence on hardware I control and to keep a record of how each conclusion was reached. The lab itself is private. The public parts are security-rag-demo and evidence-ledger . How the lab fits together Local inference, the reviewed knowledge pipeline, and the research workflow. LOCAL INFERENCE Keeping sensitive evidence local I analyse sensitive evidence on my own machine. By policy, raw captures (HAR, Burp, Takeout) stay on local machines and are not sent to hosted models. The original raw evidence stays frozen in read-only folders. The X79 Linux host is configured for on-demand local inference. It has 32 GB of system memory and 16 GB of combined GPU memory across two cards, using llama.cpp with Vulkan for model execution."
   },
   {
    "id": "site:/work/research-lab/#1",
    "title": "Research lab",
    "url": "https://shultislabs.com/work/research-lab/",
    "source": "shultislabs.com",
-   "text": "The main model is Qwen3-Coder-30B-A3B at Q4, with partial GPU offload and a 64k context. A separate model router runs on the CPU, and whisper and piper handle speech locally. KNOWLEDGE PIPELINE One Brain One Brain is an Obsidian vault that I use as a wiki for language models. An agent, Hermes, feeds it through three tiers, and ingest runs on a 15-minute schedule. BRONZE Raw ingest Incoming material enters the pipeline here. SILVER Proposed notes Notes proposed by the agent wait here for review. GOLD Approved notes The Gold folder is read-only to normal users. Nothing reaches Gold without a human approve-or-reject decision through a review script. Every decision is written to an append-only audit log. LOCAL RETRIEVAL Security RAG"
+   "text": "The active model, context window and GPU offload profile are selected per task and verified at run time. I avoid presenting a previously loaded model or a historical context setting as a permanently available service. KNOWLEDGE PIPELINE One Brain One Brain is an Obsidian-based working knowledge system, separate from Security RAG's raw evidence and provenance store. Contributions arrive in identity-scoped inboxes; agent proposals wait in Silver until an owner makes an explicit decision. The legacy direct-to-Gold auto-ingest path is disabled. BRONZE Agent-owned inboxes New atomic contributions are staged separately from the canonical wiki. SILVER Proposals and review Proposals bind source and content hashes and wait for an explicit owner decision. GOLD Curated knowledge Only approved proposals can be applied through the controlled promoter."
   },
   {
    "id": "site:/work/research-lab/#2",
    "title": "Research lab",
    "url": "https://shultislabs.com/work/research-lab/",
    "source": "shultislabs.com",
-   "text": "I search my research notes with local retrieval. Embeddings come from nomic-embed-text, and the index is a Qdrant instance running on localhost. The public security-rag-demo repository is tested in CI on Windows and Ubuntu. RESEARCH WORKFLOWS Reusable research skills I've written about 20 agent workflows that I reuse across investigations. Collect and examine evidence Evidence intake and provenance hashing Burp and HAR forensics Google Takeout forensics Check the claims A claim ledger that labels every claim VERIFIED, CORROBORATED, INFERENCE, MISSING, CONTRADICTED, or NOT TESTED A check before submission against known reasons vendors close reports Independent skeptical review Prepare the report Reproduction evidence packages Concise report writing MULTI-AGENT WORKFLOW Separate roles, human decision"
+   "text": "No agent writes Gold directly or approves its own proposal. The owner-controlled promoter rechecks the source, target path and content hashes before applying an explicitly approved change; a successful promotion writes a separate audit entry. LOCAL RETRIEVAL Security RAG Approved knowledge search and case-scoped Security RAG are separate systems. QMD indexes approved wiki content and a separate skill registry; Security RAG exposes read-only retrieval scoped to the selected case. Raw HAR, Burp, Caido and Takeout material, cookies and tokens remain in restricted evidence storage and are not copied into the wiki or skill registry. Security RAG retrieval defaults to BM25 keyword search over SQLite, and bge-small-en-v1.5 is an optional local dense model."
   },
   {
    "id": "site:/work/research-lab/#3",
    "title": "Research lab",
    "url": "https://shultislabs.com/work/research-lab/",
    "source": "shultislabs.com",
-   "text": "I use separate agents for coordination, strict review, evidence recovery, and provenance. A human makes the final call. PUBLIC PARTS What you can inspect The lab itself is private because it works with sensitive evidence. The public parts are these repositories: security-rag-demo A synthetic security investigation with source-linked evidence and regression tests. evidence-ledger Local evidence curation that preserves original files and flags ambiguous cases for manual review."
+   "text": "The public security-rag-demo repository is a synthetic, CI-tested demonstration. Its benchmark measures source retrieval and abstention on a small fixture, not generated-answer correctness or production-corpus performance. RESEARCH WORKFLOWS Reusable research skills Reusable research workflows are versioned separately from evidence. A local skill-router prototype discovers candidates, requires explicit selection, verifies selected skill-file hashes, and checks required tools against the current client's live tool list. Collect and examine evidence Evidence intake and provenance hashing Burp and HAR forensics Google Takeout forensics Check the claims A claim ledger that labels every claim VERIFIED, CORROBORATED, INFERENCE, MISSING, CONTRADICTED, or NOT TESTED A check before submission against known reasons vendors close reports Independent skeptical review Prepare the report"
+  },
+  {
+   "id": "site:/work/research-lab/#4",
+   "title": "Research lab",
+   "url": "https://shultislabs.com/work/research-lab/",
+   "source": "shultislabs.com",
+   "text": "Reproduction evidence packages Concise report writing MULTI-AGENT WORKFLOW Separate roles, human decision The orchestration prototype separates bounded research, evidence review, independent challenge, synthesis and report-drafting stages. Evidence-derived work is kept on the local inference path; model output is treated as a proposal, not proof. A human owns the final disclosure decision and every external submission. PUBLIC PARTS What you can inspect The lab itself is private because it works with sensitive evidence. The public parts are these repositories: security-rag-demo A synthetic security investigation with source-linked evidence and regression tests. evidence-ledger Local evidence curation that preserves original files and flags ambiguous cases for manual review."
   },
   {
    "id": "site:/methodology/#0",
@@ -216,14 +223,21 @@
    "title": "Methodology",
    "url": "https://shultislabs.com/methodology/",
    "source": "shultislabs.com",
-   "text": "Planned operations are not backend results. Native persistence doesn't establish its causal source without a controlled timeline. See Rendering is not instruction-following and two-account action provenance . 04 / PIPELINE 01 Acquire & preserve hash originals 02 Index & retrieve source IDs 03 Deterministic analysis exact joins 04 Challenge & correct alt. explanations 05 Gate the claim status check 06 Human adjudication final say 05 / LOCAL-FIRST Raw evidence never goes to a cloud model. Captures contain tokens, cookies and personal data. The architecture is built around that fact. Local inference Ollama with local embeddings (nomic-embed-text) and a localhost Qdrant index. Raw Burp, HAR and Takeout material stays on the workstation. Decontamination boundary Raw → decontaminated → cloud-safe. Only material that has passed the boundary can be used with hosted models. Cross-family judging"
+   "text": "Planned operations are not backend results. Native persistence doesn't establish its causal source without a controlled timeline. See Rendering is not instruction-following and two-account action provenance . 04 / PIPELINE 01 Acquire & preserve hash originals 02 Index & retrieve source IDs 03 Deterministic analysis exact joins 04 Challenge & correct alt. explanations 05 Gate the claim status check 06 Human adjudication final say 05 / LOCAL-FIRST By policy, raw evidence stays on local machines and is not sent to hosted models. Captures contain tokens, cookies and personal data. The architecture is built around that fact. Local inference and retrieval"
   },
   {
    "id": "site:/methodology/#6",
    "title": "Methodology",
    "url": "https://shultislabs.com/methodology/",
    "source": "shultislabs.com",
-   "text": "Analyst, challenger, synthesizer and verifier roles; a different model family checks the work. AI never approves a finding. Playbook memory Lessons change prompts and recorded methods, not model weights. Method scores don't establish research truth. Hash everything SHA-256 on every artifact; duplicates are only duplicates when the bytes match. 156 responses with 8 distinct bodies is 8 pieces of evidence, not 156. Keep failed tests Negative results and controls are part of the record. They're often what convinces a reviewer."
+   "text": "I use Ollama for local inference and Security RAG for local retrieval (BM25 keyword search over SQLite, with bge-small-en-v1.5 as an optional local dense model). By policy, raw captures (HAR, Burp, Takeout) stay on local machines and are not sent to hosted models. Decontamination boundary Raw → decontaminated → cloud-safe. Only material that has passed the boundary can be used with hosted models. Cross-family judging Analyst, challenger, synthesizer and verifier roles; a different model family checks the work. AI never approves a finding. Playbook memory Lessons change prompts and recorded methods, not model weights. Method scores don't establish research truth. Hash everything SHA-256 on every artifact; duplicates are only duplicates when the bytes match. 156 responses with 8 distinct bodies is 8 pieces of evidence, not 156. Keep failed tests"
+  },
+  {
+   "id": "site:/methodology/#7",
+   "title": "Methodology",
+   "url": "https://shultislabs.com/methodology/",
+   "source": "shultislabs.com",
+   "text": "Negative results and controls are part of the record. They're often what convinces a reviewer."
   },
   {
    "id": "site:/tools/#0",
@@ -237,21 +251,35 @@
    "title": "Tools",
    "url": "https://shultislabs.com/tools/",
    "source": "shultislabs.com",
-   "text": "git clone https://github.com/Josh-Shultis/security-rag-demo.git cd security-rag-demo python3 -m venv .venv .venv/bin/python -m pip install -e . .venv/bin/python -m security_rag.investigation Prints the decisive fixture, its SHA-256, the artifact and chunk IDs, the controls, and the narrow conclusion. 02 / PUBLIC Evidence Ledger Local evidence curation that never silently throws away important differences between files. Exact file identity with SHA-256; dedupe only when bytes are identical. Report-version comparison using extracted text. NEEDS_MANUAL_REVIEW when no safe automated choice exists. Copy-based bundles and manifests; originals untouched. View on GitHub TRY THE SYNTHETIC EXAMPLE python3 -m venv .venv .venv/bin/python -m pip install -e . .venv/bin/vrp-curate --roots examples/corpus \\ --tickets examples/tickets.synthetic.json --dry-run 03 / PRIVATE RESEARCH TOOLING"
+   "text": "git clone https://github.com/Josh-Shultis/security-rag-demo.git cd security-rag-demo python3 -m venv .venv .venv/bin/python -m pip install -e . .venv/bin/python -m security_rag.investigation Prints the decisive fixture, its SHA-256, the artifact and chunk IDs, the controls, and the narrow conclusion. 02 / REPRODUCIBLE MEASUREMENT Hybrid retrieval ranks known sources better — but abstains less reliably. A small, offline benchmark makes the trade-off visible instead of hiding the miss behind a single score. The benchmark uses five fictional documents and seven hand-labeled queries: five with an expected source and two that the corpus cannot answer. Measure Exact baseline Hybrid search Expected source ranked first (5 answerable queries) 3/5 5/5 Expected source in the first three results 3/5 5/5 Empty result on unanswerable queries (2 total) 2/2 1/2"
   },
   {
    "id": "site:/tools/#2",
    "title": "Tools",
    "url": "https://shultislabs.com/tools/",
    "source": "shultislabs.com",
-   "text": "What runs behind the reports Not published, because it operates on real evidence. Described here so the method is inspectable. Cipher evidence engine Read-only, source-referenced analysis: chronology, identifier partitions, missing stages, contradictions, controls, exact-value provenance. Time proximity never creates a causal edge. Local research team Four role-separated passes (analyst, challenger, synthesizer, verifier) on a local inference backend, with checked outputs and bounded corrective retries. Burp / HAR evidence minimizer Separates page-load reads from real writes and strips noise so a reviewer sees only the requests that matter. For more on the local hardware and how these pieces fit together, see my Research lab ."
+   "text": "Hybrid search returned two related garden documents for the unanswerable query “Willow Garden admission price”; neither document contained a price. That is a real abstention weakness in this fixture, not an answer-generation result. Scope: source retrieval on five synthetic documents only. The benchmark does not measure generated-answer correctness, citation accuracy, or generalization to larger corpora. Read the full method and results → · Benchmark PR #2 → 03 / PUBLIC Evidence Ledger Local evidence curation that never silently throws away important differences between files. Exact file identity with SHA-256; dedupe only when bytes are identical. Report-version comparison using extracted text. NEEDS_MANUAL_REVIEW when no safe automated choice exists. Copy-based bundles and manifests; originals untouched. View on GitHub TRY THE SYNTHETIC EXAMPLE"
+  },
+  {
+   "id": "site:/tools/#3",
+   "title": "Tools",
+   "url": "https://shultislabs.com/tools/",
+   "source": "shultislabs.com",
+   "text": "python3 -m venv .venv .venv/bin/python -m pip install -e . .venv/bin/vrp-curate --roots examples/corpus \\ --tickets examples/tickets.synthetic.json --dry-run 04 / PRIVATE RESEARCH TOOLING What runs behind the reports Not published, because it operates on real evidence. Described here so the method is inspectable. Cipher evidence engine Read-only, source-referenced analysis: chronology, identifier partitions, missing stages, contradictions, controls, exact-value provenance. Time proximity never creates a causal edge. Local research team Four role-separated passes (analyst, challenger, synthesizer, verifier) on a local inference backend, with checked outputs and bounded corrective retries. Burp / HAR evidence minimizer Separates page-load reads from real writes and strips noise so a reviewer sees only the requests that matter."
+  },
+  {
+   "id": "site:/tools/#4",
+   "title": "Tools",
+   "url": "https://shultislabs.com/tools/",
+   "source": "shultislabs.com",
+   "text": "For more on the local hardware and how these pieces fit together, see my Research lab ."
   },
   {
    "id": "site:/about/#0",
    "title": "About",
    "url": "https://shultislabs.com/about/",
    "source": "shultislabs.com",
-   "text": "About — Josh Shultis · ShultisLabs Skip to content About · Josh Shultis Evidence-first AI & application security. Independent AI/LLM and application-security researcher in Edmonton, Alberta, Canada. I test what happens when assistants like Gemini, Copilot, ChatGPT and Claude read untrusted content while holding a user's authority, and I build the tooling that turns messy traffic captures into evidence a triager can verify in minutes. Before security research, I spent 15+ years in land surveying — background that carried over into an insistence on checkable measurements and clear records."
+   "text": "About — Josh Shultis · ShultisLabs Skip to content About · Josh Shultis Evidence-first AI & application security. Independent AI/LLM and application-security researcher in Edmonton, Alberta, Canada. I test what happens when assistants like Gemini, Copilot, ChatGPT and Claude read untrusted content while holding a user's authority, and I build the tooling that turns messy traffic captures into evidence a triager can verify in minutes. Education & earlier field work NAIT — Civil Survey Coursework. Before security research, I spent 15+ years in land surveying — background that carried over into an insistence on checkable measurements and clear records."
   },
   {
    "id": "site:/about/#1",
@@ -265,7 +293,7 @@
    "title": "About",
    "url": "https://shultislabs.com/about/",
    "source": "shultislabs.com",
-   "text": "Credited in MCP servers v2.3.0 release notes for issue #4912 (fixed in PR #5390). Public, CI-tested tools: security-rag-demo , evidence-ledger . Coordinated disclosure with major AI vendors; details are published only after each report is closed. Toolkit Burp Suite Caido HAR analysis Python PowerShell Linux & Windows Git Ollama llama.cpp Qdrant Network captures Google Takeout forensics Résumé A current résumé is available on request. Request résumé"
+   "text": "Credited in MCP servers v2.3.0 release notes for issue #4912 ; maintainer @cliffhall authored the logging improvement in PR #5390 . Public, CI-tested tools: security-rag-demo , evidence-ledger . Coordinated disclosure with major AI vendors; details are published only after each report is closed. Toolkit Burp Suite Caido HAR analysis Python PowerShell TypeScript Node.js compatibility Linux & Windows Git Ollama llama.cpp SQLite Network captures Google Takeout forensics Résumé A current résumé is available on request. Request résumé"
   },
   {
    "id": "site:/contact/#0",
