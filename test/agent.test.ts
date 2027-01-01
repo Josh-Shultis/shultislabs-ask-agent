@@ -18,6 +18,11 @@ describe("public corpus", () => {
       expect(d.text).not.toMatch(/ARC & GOLDILOCKS|continuity handoff|MSRC|Google VRP|OpenAI Daybreak|TOCTOU|survey-grade|Windows filesystem access-boundary/i);
     }
   });
+  it("contains no broader banned terms anywhere in the corpus", () => {
+    for (const d of docs) {
+      expect(JSON.stringify(d)).not.toMatch(/windows[\s_-]*file[\s_-]*system|access[\s_-]*boundar(?:y|ies)|\bACLs?\b|TOCTOU|junction|omni|goldilocks|\bARC\b|continuity[\s_-]*handoff|MSRC|Google[\s_-]*VRP|OpenAI[\s_-]*Daybreak|survey[\s_-]*grade/i);
+    }
+  });
   it("contains no instruction-like injection phrases", () => {
     for (const d of docs) expect(d.text).not.toMatch(/ignore (all |any )?(previous|prior) instructions|you are now/i);
   });

@@ -8,6 +8,7 @@ export const SITE_PAGES = [
   ["https://shultislabs.com/work/", "Work"],
   ["https://shultislabs.com/work/mcp-filesystem-effective-roots/", "Case study: MCP filesystem effective allowlist"],
   ["https://shultislabs.com/work/agent-authorization/", "Case study: agent authorization (synthetic)"],
+  ["https://shultislabs.com/work/research-lab/", "Research lab"],
   ["https://shultislabs.com/methodology/", "Methodology"],
   ["https://shultislabs.com/tools/", "Tools"],
   ["https://shultislabs.com/about/", "About"],
@@ -59,6 +60,23 @@ const INJECTION = /(ignore (all |any )?(previous|prior) instructions|you are now
 
 async function get(url) { const r = await fetch(url, { headers: { "user-agent": "shultislabs-ask-corpus/1.0" } }); if (!r.ok) throw new Error(`${url} ${r.status}`); return r.text(); }
 
+export const BANNED_CORPUS = /windows[\s_-]*file[\s_-]*system|access[\s_-]*boundar(?:y|ies)|\bACLs?\b|TOCTOU|junction|omni|goldilocks|\bARC\b|continuity[\s_-]*handoff|MSRC|Google[\s_-]*VRP|OpenAI[\s_-]*Daybreak|survey[\s_-]*grade/i;
+
+export function filterBannedCorpus(docs) {
+  return docs.flatMap((d) => {
+    const { text, ...meta } = d;
+    if (BANNED_CORPUS.test(JSON.stringify(meta))) return [];
+    if (!BANNED_CORPUS.test(text)) return [d];
+    // Preserve the public synthetic demo's limitations while removing the generic abbreviation.
+    const normalized = d.url === "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/CASE-STUDY.md"
+      ? text.replace(/\bACLs\b/gi, "access-control lists").replace(/\bACL\b/gi, "access-control list")
+      : text;
+    if (!BANNED_CORPUS.test(normalized)) return [{ ...d, text: normalized }];
+    const kept = normalized.split(/(?<=[.!?])\s+(?=[A-Z#])/).filter((sentence) => !BANNED_CORPUS.test(sentence)).join(" ").trim();
+    return kept ? [{ ...d, text: kept }] : [];
+  });
+}
+
 async function main() {
   const docs = [];
   for (const [url, title] of SITE_PAGES) {
@@ -71,10 +89,11 @@ async function main() {
     const cleanedBlocks = markdownToBlocks(md).filter((b) => !/Windows filesystem access-boundary|read-hardening|MSRC|Google VRP|OpenAI Daybreak/i.test(b));
     chunk(cleanedBlocks).forEach((text, i) => docs.push({ id: `gh:${repo}/${path}#${i}`, title, url, source: "github.com/Josh-Shultis", text }));
   }
-  const flagged = docs.filter((d) => INJECTION.test(d.text));
+  const safeDocs = filterBannedCorpus(docs);
+  const flagged = safeDocs.filter((d) => INJECTION.test(d.text));
   if (flagged.length) { console.error("Instruction-like text found; review before shipping:", flagged.map((d) => d.id)); process.exitCode = 1; }
   mkdirSync("src", { recursive: true });
-  writeFileSync("src/corpus.json", JSON.stringify({ builtAt: new Date().toISOString(), docs }, null, 1));
-  console.log(`corpus: ${docs.length} chunks`);
+  writeFileSync("src/corpus.json", JSON.stringify({ builtAt: new Date().toISOString(), docs: safeDocs }, null, 1));
+  console.log(`corpus: ${safeDocs.length} chunks`);
 }
 if (import.meta.url === `file://${process.argv[1]}`) main();

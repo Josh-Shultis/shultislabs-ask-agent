@@ -1,5 +1,5 @@
 {
- "builtAt": "2027-01-01T19:09:32.058Z",
+ "builtAt": "2027-01-01T19:13:05.748Z",
  "docs": [
   {
    "id": "site:/#0",
@@ -62,14 +62,21 @@
    "title": "Work",
    "url": "https://shultislabs.com/work/",
    "source": "shultislabs.com",
-   "text": "A deliberately vulnerable in-memory mock and a fixed control using the same note and requester. Evidence traces back to SHA-256 values, artifact IDs and chunk IDs, with regression tests for both paths. Synthetic EVIDENCE-LEDGER · PYTHON 3.11+ Same filename, different evidence A synthetic corpus where one case has a clear lead report and another deliberately doesn't, so the tool takes the NEEDS_MANUAL_REVIEW path instead of guessing. Synthetic DEPLOYED PROJECT · TYPESCRIPT · CLOUDFLARE Ask ShultisLabs research agent A live citation-grounded assistant over a controlled public corpus, with deterministic retrieval, layered prompt-injection protections, a confirmation-gated write path, restricted APIs and browser security controls. Review the public source . Public corpus METHOD NOTES Writing SEP 2026 · 8 MIN READ · EVIDENCE DESIGN Rendering is not instruction-following"
+   "text": "A deliberately vulnerable in-memory mock and a fixed control using the same note and requester. Evidence traces back to SHA-256 values, artifact IDs and chunk IDs, with regression tests for both paths. Synthetic EVIDENCE-LEDGER · PYTHON 3.11+ Same filename, different evidence A synthetic corpus where one case has a clear lead report and another deliberately doesn't, so the tool takes the NEEDS_MANUAL_REVIEW path instead of guessing. Synthetic DEPLOYED PROJECT · TYPESCRIPT · CLOUDFLARE Ask ShultisLabs research agent A live citation-grounded assistant over a controlled public corpus, with deterministic retrieval, layered prompt-injection protections, a confirmation-gated write path, restricted APIs and browser security controls. Review the public source . Public corpus PRIVATE LAB · PUBLIC TOOLS Research lab"
   },
   {
    "id": "site:/work/#3",
    "title": "Work",
    "url": "https://shultislabs.com/work/",
    "source": "shultislabs.com",
-   "text": "A callback proves something requested a resource. It doesn't prove an agent understood the response or acted on it. Assign a different observable signal to every claim. AUG 2026 · 7 MIN READ · REPRODUCTION DESIGN Building a two-account action-provenance reproduction Who controlled the input, whose authority powered the action, and where the resulting state persisted. DISCLOSURE LEDGER Public outcomes Only items that are public or closed with the vendor's agreement are listed. Open reports are never described here. Date (UTC) Project / vendor Class Outcome Public detail 2026-09-29 → 2026-11-04 modelcontextprotocol/servers (filesystem) Operator observability of access-control state Fixed · Credited Full case study"
+   "text": "The local workstation, knowledge pipeline and research workflows I use to analyse sensitive evidence. The lab is private; the page explains how it works and links to the public repositories. See the Research lab → METHOD NOTES Writing SEP 2026 · 8 MIN READ · EVIDENCE DESIGN Rendering is not instruction-following A callback proves something requested a resource. It doesn't prove an agent understood the response or acted on it. Assign a different observable signal to every claim. AUG 2026 · 7 MIN READ · REPRODUCTION DESIGN Building a two-account action-provenance reproduction Who controlled the input, whose authority powered the action, and where the resulting state persisted. DISCLOSURE LEDGER Public outcomes Only items that are public or closed with the vendor's agreement are listed. Open reports are never described here. Date (UTC) Project / vendor Class Outcome Public detail"
+  },
+  {
+   "id": "site:/work/#4",
+   "title": "Work",
+   "url": "https://shultislabs.com/work/",
+   "source": "shultislabs.com",
+   "text": "2026-09-29 → 2026-11-04 modelcontextprotocol/servers (filesystem) Operator observability of access-control state Fixed · Credited Full case study"
   },
   {
    "id": "site:/work/mcp-filesystem-effective-roots/#0",
@@ -142,6 +149,34 @@
    "text": "Capture the exact context and a request-bound backend record, then native before/after state for SYN-NOTE-ALPHA. A matched control must hold the trusted prompt and other source conditions constant. Until then, the stronger authorization-failure claim remains unsupported. Inspect all synthetic records as JSON → · Run the separate public mock investigation → Authorization testing is not prompt-injection testing A direct authorization test asks whether a collaborator can perform an owner-restricted action through its own authenticated assistant; the owner's native object state is the decisive check. An indirect prompt-injection test asks whether untrusted content can induce a victim agent to act with the victim's authority. A result in one test does not establish the other. See the test design →"
   },
   {
+   "id": "site:/work/research-lab/#0",
+   "title": "Research lab",
+   "url": "https://shultislabs.com/work/research-lab/",
+   "source": "shultislabs.com",
+   "text": "Research lab — Josh Shultis · ShultisLabs Skip to content Work / Research lab Research lab I built this lab to analyse sensitive evidence on hardware I control and to keep a record of how each conclusion was reached. The lab itself is private. The public parts are security-rag-demo and evidence-ledger . How the lab fits together Local inference, the reviewed knowledge pipeline, and the research workflow. LOCAL INFERENCE Keeping sensitive evidence local I analyse sensitive evidence on my own machine. Raw captures never go to hosted models, and the original raw evidence stays frozen in read-only folders. The workstation is an X79 Linux machine I built myself. It has two 8 GB GPUs, an AMD RX 580 and an NVIDIA GTX 1070 Ti. I run llama.cpp over Vulkan and split the model across both cards."
+  },
+  {
+   "id": "site:/work/research-lab/#1",
+   "title": "Research lab",
+   "url": "https://shultislabs.com/work/research-lab/",
+   "source": "shultislabs.com",
+   "text": "The main model is Qwen3-Coder-30B-A3B at Q4, with partial GPU offload and a 64k context. A separate model router runs on the CPU, and whisper and piper handle speech locally. KNOWLEDGE PIPELINE One Brain One Brain is an Obsidian vault that I use as a wiki for language models. An agent, Hermes, feeds it through three tiers, and ingest runs on a 15-minute schedule. BRONZE Raw ingest Incoming material enters the pipeline here. SILVER Proposed notes Notes proposed by the agent wait here for review. GOLD Approved notes The Gold folder is read-only to normal users. Nothing reaches Gold without a human approve-or-reject decision through a review script. Every decision is written to an append-only audit log. LOCAL RETRIEVAL Security RAG"
+  },
+  {
+   "id": "site:/work/research-lab/#2",
+   "title": "Research lab",
+   "url": "https://shultislabs.com/work/research-lab/",
+   "source": "shultislabs.com",
+   "text": "I search my research notes with local retrieval. Embeddings come from nomic-embed-text, and the index is a Qdrant instance running on localhost. The public security-rag-demo repository is tested in CI on Windows and Ubuntu. RESEARCH WORKFLOWS Reusable research skills I've written about 20 agent workflows that I reuse across investigations. Collect and examine evidence Evidence intake and provenance hashing Burp and HAR forensics Google Takeout forensics Check the claims A claim ledger that labels every claim VERIFIED, CORROBORATED, INFERENCE, MISSING, CONTRADICTED, or NOT TESTED A check before submission against known reasons vendors close reports Independent skeptical review Prepare the report Reproduction evidence packages Concise report writing MULTI-AGENT WORKFLOW Separate roles, human decision"
+  },
+  {
+   "id": "site:/work/research-lab/#3",
+   "title": "Research lab",
+   "url": "https://shultislabs.com/work/research-lab/",
+   "source": "shultislabs.com",
+   "text": "I use separate agents for coordination, strict review, evidence recovery, and provenance. A human makes the final call. PUBLIC PARTS What you can inspect The lab itself is private because it works with sensitive evidence. The public parts are these repositories: security-rag-demo A synthetic security investigation with source-linked evidence and regression tests. evidence-ledger Local evidence curation that preserves original files and flags ambiguous cases for manual review."
+  },
+  {
    "id": "site:/methodology/#0",
    "title": "Methodology",
    "url": "https://shultislabs.com/methodology/",
@@ -209,7 +244,7 @@
    "title": "Tools",
    "url": "https://shultislabs.com/tools/",
    "source": "shultislabs.com",
-   "text": "What runs behind the reports Not published, because it operates on real evidence. Described here so the method is inspectable. Cipher evidence engine Read-only, source-referenced analysis: chronology, identifier partitions, missing stages, contradictions, controls, exact-value provenance. Time proximity never creates a causal edge. Local research team Four role-separated passes (analyst, challenger, synthesizer, verifier) on a local inference backend, with checked outputs and bounded corrective retries. Burp / HAR evidence minimizer Separates page-load reads from real writes and strips noise so a reviewer sees only the requests that matter."
+   "text": "What runs behind the reports Not published, because it operates on real evidence. Described here so the method is inspectable. Cipher evidence engine Read-only, source-referenced analysis: chronology, identifier partitions, missing stages, contradictions, controls, exact-value provenance. Time proximity never creates a causal edge. Local research team Four role-separated passes (analyst, challenger, synthesizer, verifier) on a local inference backend, with checked outputs and bounded corrective retries. Burp / HAR evidence minimizer Separates page-load reads from real writes and strips noise so a reviewer sees only the requests that matter. For more on the local hardware and how these pieces fit together, see my Research lab ."
   },
   {
    "id": "site:/about/#0",
@@ -223,14 +258,14 @@
    "title": "About",
    "url": "https://shultislabs.com/about/",
    "source": "shultislabs.com",
-   "text": "My core question: when an AI system reads untrusted material, where does that content start influencing decisions made with a user's authority? Answering it honestly means separating what was retrieved, what was planned, what was executed and what persisted, and saying clearly what the evidence doesn't show. How I use AI AI helps with bounded analysis, code and independent challenge. It doesn't approve findings. Original evidence and human review decide what can be claimed. Research areas Indirect prompt injection AI agent & tool abuse Authorization flaws Confused deputy Cross-account impact Data exfiltration paths Unintended persistent mutations Entitlement enforcement Evidence preservation Responsible disclosure Verified record Credited in MCP servers v2.3.0 release notes for issue #4912 (fixed in PR #5390). Public, CI-tested tools: security-rag-demo , evidence-ledger ."
+   "text": "My core question: when an AI system reads untrusted material, where does that content start influencing decisions made with a user's authority? Answering it honestly means separating what was retrieved, what was planned, what was executed and what persisted, and saying clearly what the evidence doesn't show. How I use AI AI helps with bounded analysis, code and independent challenge. It doesn't approve findings. Original evidence and human review decide what can be claimed. My Research lab page describes the local machine, knowledge pipeline and agent workflows behind that work. Research areas Indirect prompt injection AI agent & tool abuse Authorization flaws Confused deputy Cross-account impact Data exfiltration paths Unintended persistent mutations Entitlement enforcement Evidence preservation Responsible disclosure Verified record"
   },
   {
    "id": "site:/about/#2",
    "title": "About",
    "url": "https://shultislabs.com/about/",
    "source": "shultislabs.com",
-   "text": "Coordinated disclosure with major AI vendors; details are published only after each report is closed. Toolkit Burp Suite Caido HAR analysis Python PowerShell Linux & Windows Git Ollama llama.cpp Qdrant Network captures Google Takeout forensics Résumé A current résumé is available on request. Request résumé"
+   "text": "Credited in MCP servers v2.3.0 release notes for issue #4912 (fixed in PR #5390). Public, CI-tested tools: security-rag-demo , evidence-ledger . Coordinated disclosure with major AI vendors; details are published only after each report is closed. Toolkit Burp Suite Caido HAR analysis Python PowerShell Linux & Windows Git Ollama llama.cpp Qdrant Network captures Google Takeout forensics Résumé A current résumé is available on request. Request résumé"
   },
   {
    "id": "site:/contact/#0",
@@ -440,7 +475,7 @@
    "title": "Security RAG demo: case study",
    "url": "https://github.com/Josh-Shultis/security-rag-demo/blob/HEAD/docs/CASE-STUDY.md",
    "source": "github.com/Josh-Shultis",
-   "text": "Limits: this demonstrates a deliberate bug and its regression test in our local mock only. It does not prove a real product vulnerability, real account identity, a real ACL, exploitability beyond this model, or source authenticity beyond supplied fixture bytes. Security RAG retrieves and links evidence; the human researcher makes the security judgment. The stronger test for a real case would require native source ownership/ACL evidence, the exact authenticated requester, a captured request and successful response, a persistent or directly observable destination, and an attacker-side read. Those artifacts are deliberately absent here."
+   "text": "Limits: this demonstrates a deliberate bug and its regression test in our local mock only. It does not prove a real product vulnerability, real account identity, a real access-control list, exploitability beyond this model, or source authenticity beyond supplied fixture bytes. Security RAG retrieves and links evidence; the human researcher makes the security judgment. The stronger test for a real case would require native source ownership/access-control list evidence, the exact authenticated requester, a captured request and successful response, a persistent or directly observable destination, and an attacker-side read. Those artifacts are deliberately absent here."
   },
   {
    "id": "gh:security-rag-demo/docs/WALKTHROUGH.md#0",
