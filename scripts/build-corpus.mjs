@@ -91,10 +91,10 @@ async function main() {
   }
   // Rebuild only after the corrected website is deployed.
   const safeDocs = filterBannedCorpus(docs);
-  const stalePattern = /qdrant|faiss|about 20|append[\s-]*only|never go to hosted|nothing reaches gold without|raw captures stay local/i;
-  const siteStale = safeDocs.filter((d) => d.source === "shultislabs.com" && stalePattern.test(d.text));
+  const stalePattern = /qdrant|faiss|nomic|local embeddings|never go(?:es)?|never leaves?|cloud models?|raw captures stay local/i;
+  const siteStale = safeDocs.filter((d) => stalePattern.test(JSON.stringify(d)));
   const labText = safeDocs.filter((d) => d.url === "https://shultislabs.com/work/research-lab/").map((d) => d.text).join(" ");
-  const required = ["local RAG over evidence and notes", "16 reusable agent workflow playbooks", "Every review decision is logged and committed to Git", "Raw evidence is analysed locally", "human approval before agent-proposed notes become shared project context"];
+  const required = ["Security RAG retrieval defaults to BM25 keyword search over SQLite", "bge-small-en-v1.5 is an optional local dense model", "By policy, raw captures (HAR, Burp, Takeout) stay on local machines and are not sent to hosted models."];
   const missing = required.filter((phrase) => !labText.includes(phrase));
   if (siteStale.length || missing.length) {
     throw new Error(`Research lab corrections are not live; deploy the corrected site before rebuilding. Stale chunks: ${siteStale.map((d) => d.id).join(", ") || "none"}. Missing corrected phrases: ${missing.join(" | ") || "none"}.`);
