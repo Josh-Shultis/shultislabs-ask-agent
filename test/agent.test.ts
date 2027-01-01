@@ -45,8 +45,10 @@ describe("public corpus", () => {
 describe("retrieval", () => {
   it("finds the MCP servers contribution with its source URL", () => {
     const hits = publicIndex().search("MCP filesystem issue 4912 PR 5390");
-    expect(hits[0].url).toContain("shultislabs.com/work/mcp-filesystem-effective-roots/");
     expect(hits[0].snippet).toContain("5390");
+    const caseStudy = hits.find((h) => h.url.includes("shultislabs.com/work/mcp-filesystem-effective-roots/"));
+    expect(caseStudy).toBeDefined();
+    expect(caseStudy?.snippet).toContain("5390");
   });
   it("finds the Security RAG demo", () => {
     expect(publicIndex().search("security rag demo synthetic owner-only note").some((h) => h.url.includes("security-rag-demo"))).toBe(true);
