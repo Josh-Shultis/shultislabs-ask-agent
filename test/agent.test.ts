@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { PublicIndex, publicIndex, tokenize } from "../src/retrieval";
 import { runChat, sanitizeHttpMessages, toNdjson } from "../src/chat";
 import { validateInquiry } from "../src/validation";
-import { isAllowedOrigin } from "../src/http";
+import { buildPageCsp, isAllowedOrigin } from "../src/http";
 import { SYSTEM_PROMPT } from "../src/prompt";
 import corpus from "../src/corpus.json";
 import { readNdjson, scriptedModel } from "./helpers";
@@ -12,8 +12,11 @@ describe("public corpus", () => {
   it("only contains allowlisted public sources", () => {
     for (const d of docs) expect(d.url).toMatch(/^https:\/\/(shultislabs\.com\/|github\.com\/Josh-Shultis\/(security-rag-demo|evidence-ledger|Josh-Shultis)\/)/);
   });
-  it("excludes instruction-bearing lab, continuity and URL-test pages", () => {
-    for (const d of docs) expect(d.url).not.toMatch(/ipi-lab|continuity-|url-tests/);
+  it("excludes instruction-bearing lab, continuity and URL-test pages and forbidden claims", () => {
+    for (const d of docs) {
+      expect(d.url).not.toMatch(/ipi-lab|continuity-|url-tests|\/projects\/|\/research\/|\/case-studies\/|disclosure\.html/);
+      expect(d.text).not.toMatch(/ARC & GOLDILOCKS|continuity handoff|MSRC|Google VRP|OpenAI Daybreak|TOCTOU|survey-grade|Windows filesystem access-boundary/i);
+    }
   });
   it("contains no instruction-like injection phrases", () => {
     for (const d of docs) expect(d.text).not.toMatch(/ignore (all |any )?(previous|prior) instructions|you are now/i);
@@ -23,7 +26,7 @@ describe("public corpus", () => {
 describe("retrieval", () => {
   it("finds the MCP servers contribution with its source URL", () => {
     const hits = publicIndex().search("MCP filesystem issue 4912 PR 5390");
-    expect(hits[0].url).toContain("github.com/Josh-Shultis/Josh-Shultis");
+    expect(hits[0].url).toContain("shultislabs.com/work/mcp-filesystem-effective-roots/");
     expect(hits[0].snippet).toContain("5390");
   });
   it("finds the Security RAG demo", () => {
@@ -77,6 +80,11 @@ describe("CORS origins", () => {
     expect(isAllowedOrigin("http://shultislabs.com")).toBe(false);
     expect(isAllowedOrigin(null)).toBe(false);
     expect(isAllowedOrigin("https://partner.example", "https://partner.example")).toBe(true);
+  });
+  it("includes validated https EXTRA_ORIGINS in frame-ancestors CSP only", () => {
+    const csp = buildPageCsp("https://shultislabs-site.joshshultis.workers.dev, http://bad.example, not-a-url");
+    expect(csp).toContain("frame-ancestors 'self' https://shultislabs.com https://*.shultislabs.com https://*.pages.dev https://shultislabs-site.joshshultis.workers.dev;");
+    expect(csp).not.toContain("bad.example");
   });
 });
 

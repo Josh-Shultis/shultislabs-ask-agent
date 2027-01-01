@@ -17,3 +17,23 @@ export function isAllowedOrigin(origin: string | null, extra = ""): boolean {
   return extra.split(",").map((s) => s.trim()).filter(Boolean).includes(origin);
 }
 
+
+export function parseExtraOrigins(extra = ""): string[] {
+  const out: string[] = [];
+  for (const raw of extra.split(",")) {
+    const t = raw.trim();
+    if (!t) continue;
+    try {
+      const u = new URL(t);
+      if (u.protocol === "https:" && !out.includes(u.origin)) out.push(u.origin);
+    } catch {
+      // ignore invalid origin entries
+    }
+  }
+  return out;
+}
+
+export function buildPageCsp(extra = ""): string {
+  const ancestors = ["'self'", "https://shultislabs.com", "https://*.shultislabs.com", "https://*.pages.dev", ...parseExtraOrigins(extra)];
+  return `default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors ${ancestors.join(" ")}; base-uri 'none'; form-action 'self'`;
+}

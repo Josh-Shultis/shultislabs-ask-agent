@@ -5,7 +5,7 @@ import { runChat, sanitizeHttpMessages, toNdjson, workersModel } from "./chat";
 import { InquiryDesk } from "./desk";
 import { CORPUS_BUILT_AT, publicIndex } from "./retrieval";
 import { ASSETS } from "./generated/static";
-import { clientId, isAllowedOrigin } from "./http";
+import { buildPageCsp, clientId, isAllowedOrigin } from "./http";
 
 export { clientId, isAllowedOrigin };
 
@@ -47,7 +47,6 @@ const SECURITY_HEADERS: Record<string, string> = {
   "referrer-policy": "strict-origin-when-cross-origin",
   "permissions-policy": "camera=(), microphone=(), geolocation=()",
 };
-const PAGE_CSP = "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'self' https://shultislabs.com https://*.shultislabs.com https://*.pages.dev; base-uri 'none'; form-action 'self'";
 
 function json(data: unknown, status = 200, headers: Record<string, string> = {}) {
   return new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...SECURITY_HEADERS, ...headers } });
@@ -78,7 +77,7 @@ export default {
     const asset = request.method === "GET" ? ASSETS[url.pathname === "/" ? "/index.html" : url.pathname] : undefined;
     if (asset) {
       const headers: Record<string, string> = { "content-type": asset.type, "cache-control": asset.type.startsWith("text/html") ? "no-cache" : "public, max-age=86400", ...SECURITY_HEADERS };
-      if (asset.type.startsWith("text/html")) headers["content-security-policy"] = PAGE_CSP;
+      if (asset.type.startsWith("text/html")) headers["content-security-policy"] = buildPageCsp(env.EXTRA_ORIGINS);
       if (url.pathname === "/widget.js") headers["access-control-allow-origin"] = "*";
       return new Response(asset.body(), { headers });
     }

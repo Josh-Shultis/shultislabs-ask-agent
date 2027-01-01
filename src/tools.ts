@@ -19,8 +19,8 @@ export function createTools(ctx: ToolContext) {
       },
     }),
     get_methodology: tool({
-      description: "Explain ShultisLabs' evidence-first methodology: claim labels (VERIFIED, CORROBORATED, INFERENCE, MISSING, CONTRADICTED, NOT TESTED), workflow stages, and the survey-grade evidence discipline.",
-      inputSchema: z.object({ focus: z.enum(["overview", "labels", "stages", "survey-grade"]).default("overview") }),
+      description: "Explain ShultisLabs' evidence-first methodology: claim labels (VERIFIED, CORROBORATED, INFERENCE, MISSING, CONTRADICTED, NOT TESTED) and workflow stages.",
+      inputSchema: z.object({ focus: z.enum(["overview", "labels", "stages"]).default("overview") }),
       execute: async ({ focus }) => ({ focus, ...METHODOLOGY }),
     }),
     submit_contact_inquiry: tool({

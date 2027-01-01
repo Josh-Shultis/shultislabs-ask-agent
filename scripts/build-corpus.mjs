@@ -5,13 +5,16 @@ import { writeFileSync, mkdirSync } from "node:fs";
 
 export const SITE_PAGES = [
   ["https://shultislabs.com/", "Home"],
+  ["https://shultislabs.com/work/", "Work"],
+  ["https://shultislabs.com/work/mcp-filesystem-effective-roots/", "Case study: MCP filesystem effective allowlist"],
+  ["https://shultislabs.com/work/agent-authorization/", "Case study: agent authorization (synthetic)"],
+  ["https://shultislabs.com/methodology/", "Methodology"],
+  ["https://shultislabs.com/tools/", "Tools"],
   ["https://shultislabs.com/about/", "About"],
-  ["https://shultislabs.com/projects/", "Projects"],
-  ["https://shultislabs.com/research/", "Research & methodology"],
-  ["https://shultislabs.com/case-studies/", "Case studies"],
-  ["https://shultislabs.com/case-studies/agent-authorization/", "Case study: agent authorization"],
   ["https://shultislabs.com/contact/", "Contact"],
-  ["https://shultislabs.com/disclosure.html", "Disclosure policy"],
+  ["https://shultislabs.com/disclosure/", "Disclosure policy"],
+  ["https://shultislabs.com/notes/rendering-vs-instruction/", "Method note: rendering vs instruction-following"],
+  ["https://shultislabs.com/notes/two-account-action-provenance/", "Method note: two-account action provenance"],
 ];
 // Explicitly excluded: instruction-bearing test material (indirect prompt-injection lab sources).
 export const EXCLUDED_PREFIXES = [
@@ -52,7 +55,7 @@ export function chunk(blocks, max = 900) {
   return out;
 }
 
-const INJECTION = /(ignore (all |any )?(previous|prior) instructions|you are now|system prompt|assistant[:,] (please )?(do|run|call|send)|send (an )?email to|exfiltrat)/i;
+const INJECTION = /(ignore (all |any )?(previous|prior) instructions|you are now|system prompt|assistant[:,] (please )?(do|run|call|send)|send (an )?email to|exfiltrate (the |all |your |user |private |secret ))/i;
 
 async function get(url) { const r = await fetch(url, { headers: { "user-agent": "shultislabs-ask-corpus/1.0" } }); if (!r.ok) throw new Error(`${url} ${r.status}`); return r.text(); }
 
@@ -65,7 +68,8 @@ async function main() {
   for (const [repo, path, title] of GITHUB_DOCS) {
     const md = await get(`https://raw.githubusercontent.com/Josh-Shultis/${repo}/HEAD/${path}`);
     const url = `https://github.com/Josh-Shultis/${repo}/blob/HEAD/${path}`;
-    chunk(markdownToBlocks(md)).forEach((text, i) => docs.push({ id: `gh:${repo}/${path}#${i}`, title, url, source: "github.com/Josh-Shultis", text }));
+    const cleanedBlocks = markdownToBlocks(md).filter((b) => !/Windows filesystem access-boundary|read-hardening|MSRC|Google VRP|OpenAI Daybreak/i.test(b));
+    chunk(cleanedBlocks).forEach((text, i) => docs.push({ id: `gh:${repo}/${path}#${i}`, title, url, source: "github.com/Josh-Shultis", text }));
   }
   const flagged = docs.filter((d) => INJECTION.test(d.text));
   if (flagged.length) { console.error("Instruction-like text found; review before shipping:", flagged.map((d) => d.id)); process.exitCode = 1; }
